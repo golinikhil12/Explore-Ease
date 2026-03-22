@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ExploreEase - Smart Travel Planner</title>
+    <!-- Use Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+        integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body class="home-body">
+    <!-- Scroll Progress Bar (visible on mobile when form is long) -->
+    <div id="scroll-progress-bar"></div>
+    <!-- Animated Ken Burns Slideshow Background -->
+    <ul class="slideshow">
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+    </ul>
+    <div class="overlay"></div>
+    <!-- Skeleton Loader Overlay (Hidden by default) -->
+    <div id="skeleton-loader" class="skeleton-overlay" style="display: none;">
+        <div class="skeleton-container">
+            <h2 class="skeleton-title-text">Crafting Your Perfect Itinerary... <br><span>Finding the best spots &
+                    local
+                    secrets</span></h2>
+            <div class="skeleton-card">
+                <div class="skeleton-header"></div>
+                <div class="skeleton-line-long"></div>
+                <div class="skeleton-line-short"></div>
+            </div>
+            <div class="skeleton-card skeleton-delay-1">
+                <div class="skeleton-header"></div>
+                <div class="skeleton-line-long"></div>
+                <div class="skeleton-line-short"></div>
+            </div>
+            <div class="skeleton-card skeleton-delay-2">
+                <div class="skeleton-header"></div>
+                <div class="skeleton-line-long"></div>
+                <div class="skeleton-line-short"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Responsive Navbar -->
+    <nav class="navbar" id="main-navbar">
+        <div class="navbar-inner">
+            <a href="/" class="navbar-brand">🧭 Explore<span>Ease</span></a>
+
+            <div class="navbar-right" id="navbar-right">
+                <div id="google_translate_element" class="translate-wrapper"></div>
+                <a href="#" onclick="promptForName()" class="auth-btn glass-btn"><i class="fas fa-user-edit"></i> Change Name</a>
+            </div>
+
+            <!-- Hamburger -->
+            <button class="hamburger" id="hamburger-btn" aria-label="Toggle menu" onclick="toggleMobileMenu()">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+
+        <!-- Mobile Dropdown -->
+        <div class="mobile-menu" id="mobile-menu">
+            <a href="#" onclick="promptForName()" class="mobile-link"><i class="fas fa-user-edit"></i> Change Name</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <header class="header">
+            <h1 class="logo">🧭 Explore<span>Ease</span></h1>
+            <p class="subtitle">Plan Smart. Travel Easy. Discover your next adventure.</p>
+        </header>
+
+        <!-- Welcome Modal -->
+        <div id="welcome-modal" class="skeleton-overlay" style="display: none; background: rgba(0,0,0,0.8); z-index: 10000; align-items: center; justify-content: center; position: fixed; top: 0; left: 0; width: 100%; height: 100%;">
+            <div class="glass-card" style="padding: 40px; text-align: center; max-width: 400px; width: 90%; animation: slideInUp 0.6s ease forwards;">
+                <h2 style="margin-bottom: 15px;">Welcome to ExploreEase</h2>
+                <p style="margin-bottom: 20px; color: #ddd; font-size: 0.95rem; line-height: 1.5;">To personalize your upcoming itineraries and travel dashboard, please enter your preferred name.</p>
+                <input type="text" id="guest-name-input" class="city-search-input" placeholder="Your Name" style="margin-bottom: 20px; text-align: center;">
+                <button type="button" onclick="saveName()" class="submit-btn hover-effect">Start Planning</button>
+            </div>
+        </div>
+
+        <!-- Personalized Greeting Banner -->
+        <div class="greeting-banner" id="greeting-banner" style="display: none;">
+            <div class="greeting-avatar">
+                <span class="avatar-letter" id="avatar-letter">?</span>
+                <span class="avatar-pulse"></span>
+            </div>
+            <div class="greeting-text-block">
+                <p class="greeting-hey">Hey, <span class="greeting-name" id="display-name">Explorer</span>! 👋</p>
+                <p class="greeting-question" id="greeting-typewriter"></p>
+            </div>
+            <div class="greeting-compass">🧭</div>
+        </div>
+
+        <form action="/plan" method="post" class="planner-form glass-card">
+            <h2>Start Exploring</h2>
+
+            <div class="form-group city-search-group" id="city-search-group">
+                <label for="city-search-input">Where do you want to go?</label>
+
+                <!-- Hidden real input that gets submitted -->
+                <input type="hidden" name="city" id="city" required>
+
+                <!-- Visible search input -->
+                <div class="city-search-wrapper" id="city-search-wrapper">
+                    <span class="city-search-icon"><i class="fas fa-search"></i></span>
+                    <input
+                        type="text"
+                        id="city-search-input"
+                        class="city-search-input"
+                        placeholder="🌍 Search a city…"
+                        autocomplete="off"
+                        spellcheck="false"
+                        aria-label="Search city"
+                        aria-autocomplete="list"
+                        aria-controls="city-dropdown"
+                    >
+                    <span class="city-search-clear" id="city-search-clear" title="Clear" style="display:none;">
+                        <i class="fas fa-times-circle"></i>
+                    </span>
+                </div>
+
+                <!-- Dropdown results list -->
+                <ul class="city-dropdown" id="city-dropdown" role="listbox" style="display:none;">
+                    <!-- populated by JS -->
+                </ul>
+
+                <p class="city-search-hint" id="city-search-hint">Type to search from {{ cities | length }} destinations</p>
+            </div>
+
+            <div class="form-group">
+                <label for="month">When are you traveling? (Optional - For Event Suggestions)</label>
+                <div class="select-wrapper">
+                    <select name="month" id="month">
+                        <option value="" selected>Flexible / Don't know</option>
+                        <option value="January">January</option>
+                        <option value="February">February</option>
+                        <option value="March">March</option>
+                        <option value="April">April</option>
+                        <option value="May">May</option>
+                        <option value="June">June</option>
+                        <option value="July">July</option>
+                        <option value="August">August</option>
+                        <option value="September">September</option>
+                        <option value="October">October</option>
+                        <option value="November">November</option>
+                        <option value="December">December</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="days">How many days? (Optional - Auto calculated if blank)</label>
+                <input type="number" id="days" name="days" min="1" max="14" placeholder="e.g. 3">
+            </div>
+
+            <div class="form-group interests-group">
+                <label>What are your interests?</label>
+                <div class="checkbox-grid">
+                    {% for category in categories %}
+                    <label class="checkbox-label">
+                        <input type="checkbox" name="categories" value="{{ category }}">
+                        <span class="custom-checkbox"></span>
+                        {{ category }}
+                    </label>
+                    {% endfor %}
+                </div>
+            </div>
+
+            <!-- AI Mode Toggle -->
+            <div class="form-group">
+                <label class="ai-toggle-label"
+                    style="display: flex; align-items: center; justify-content: space-between; background: linear-gradient(135deg, rgba(88,166,255,0.1), rgba(163,113,247,0.1)); padding: 15px; border-radius: 12px; border: 1px solid rgba(163,113,247,0.3); cursor: pointer; transition: 0.3s;">
+                    <div>
+                        <strong style="color: #a371f7;"><i class="fas fa-magic"></i> Expert AI Mode</strong>
+                        <p style="margin: 5px 0 0 0; font-size: 0.85rem; color: #aaa;">Enable highly personalized,
+                            dynamic itineraries powered by simulated AI.</p>
+                    </div>
+                    <label class="switch" style="position: relative; display: inline-block; width: 46px; height: 24px;">
+                        <input type="checkbox" name="ai_mode" id="ai_mode" style="opacity: 0; width: 0; height: 0;">
+                        <span class="slider round"
+                            style="position: absolute; cursor: pointer; top: 0; left: 0; right: 0; bottom: 0; background-color: rgba(255,255,255,0.2); transition: .4s; border-radius: 34px;"></span>
+                        <style>
+                            .slider:before {
+                                position: absolute;
+                                content: "";
+                                height: 18px;
+                                width: 18px;
+                                left: 3px;
+                                bottom: 3px;
+                                background-color: white;
+                                transition: .4s;
+                                border-radius: 50%;
+                            }
+
+                            input:checked+.slider {
+                                background-color: #a371f7;
+                            }
+
+                            input:checked+.slider:before {
+                                transform: translateX(22px);
+                            }
+                        </style>
+                    </label>
+                </label>
+            </div>
+
+            <input type="hidden" name="user_lat" id="user_lat">
+            <input type="hidden" name="user_lng" id="user_lng">
+
+            <button type="submit" id="submit-btn" class="submit-btn hover-effect">Generate My Itinerary</button>
+        </form>
+    </div>
+
+    <script>
+        // Scroll Progress Bar
+        (function() {
+            const bar = document.getElementById('scroll-progress-bar');
+            if (!bar) return;
+            function onScroll() {
+                const scrollTop = window.scrollY || document.documentElement.scrollTop;
+                const docH = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+                bar.style.width = (docH > 0 ? (scrollTop / docH) * 100 : 0) + '%';
+            }
+            window.addEventListener('scroll', onScroll, { passive: true });
+            onScroll();
+        })();
+
+        // ===================== LIVE CITY SEARCH =====================
+        (function () {
+            // City list from Flask
+            const ALL_CITIES = {{ cities | tojson }};
+
+            // Emoji flags / icons per city
+            const CITY_META = {
+                'Goa': { flag: '🏖️', country: 'India' },
+                'Mumbai': { flag: '🌆', country: 'India' },
+                'Delhi': { flag: '🏛️', country: 'India' },
+                'Jaipur': { flag: '🏰', country: 'India' },
+                'Agra': { flag: '🕌', country: 'India' },
+                'Varanasi': { flag: '🛕', country: 'India' },
+                'Rishikesh': { flag: '🧘', country: 'India' },
+                'Manali': { flag: '🏔️', country: 'India' },
+                'Munnar': { flag: '🌿', country: 'India' },
+                'Udaipur': { flag: '🪷', country: 'India' },
+                'Pondicherry': { flag: '🌸', country: 'India' },
+                'Warangal': { flag: '🏯', country: 'India' },
+                'Bali': { flag: '🌴', country: 'Indonesia' },
+                'Dubai': { flag: '🏙️', country: 'UAE' },
+                'Paris': { flag: '🗼', country: 'France' },
+                'Tokyo': { flag: '⛩️', country: 'Japan' },
+            };
+
+            const searchInput = document.getElementById('city-search-input');
+            const hiddenInput = document.getElementById('city');
+            const dropdown   = document.getElementById('city-dropdown');
+            const clearBtn   = document.getElementById('city-search-clear');
+            const hint       = document.getElementById('city-search-hint');
+            const wrapper    = document.getElementById('city-search-wrapper');
+
+            if (!searchInput) return;
+
+            let activeIndex = -1;
+            let currentItems = [];
+            let selectedCity = '';
+
+            function escapeHtml(text) {
+                return text.replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+            }
+
+            function highlight(text, query) {
+                if (!query) return escapeHtml(text);
+                const idx = text.toLowerCase().indexOf(query.toLowerCase());
+                if (idx === -1) return escapeHtml(text);
+                return escapeHtml(text.slice(0, idx))
+                     + '<mark>' + escapeHtml(text.slice(idx, idx + query.length)) + '</mark>'
+                     + escapeHtml(text.slice(idx + query.length));
+            }
+
+            function renderDropdown(query) {
+                const q = query.trim().toLowerCase();
+                currentItems = q
+                    ? ALL_CITIES.filter(c => c.toLowerCase().includes(q))
+                    : [...ALL_CITIES];
+
+                dropdown.innerHTML = '';
+                activeIndex = -1;
+
+                if (currentItems.length === 0) {
+                    dropdown.innerHTML = '<li class="city-no-result"><i class="fas fa-map-marker-slash"></i> No destinations found</li>';
+                    dropdown.style.display = 'block';
+                    hint.style.display = 'none';
+                    return;
+                }
+
+                currentItems.forEach((city, i) => {
+                    const meta = CITY_META[city] || { flag: '📍', country: '' };
+                    const li = document.createElement('li');
+                    li.className = 'city-option';
+                    li.setAttribute('role', 'option');
+                    li.setAttribute('data-value', city);
+                    li.innerHTML = `
+                        <span class="city-opt-flag">${meta.flag}</span>
+                        <span class="city-opt-name">${highlight(city, query.trim())}</span>
+                        ${meta.country ? `<span class="city-opt-country">${meta.country}</span>` : ''}
+                    `;
+                    li.addEventListener('mousedown', (e) => {
+                        e.preventDefault();
+                        selectCity(city);
+                    });
+                    li.addEventListener('mouseover', () => {
+                        setActive(i);
+                    });
+                    dropdown.appendChild(li);
+                });
+
+                dropdown.style.display = 'block';
+                hint.style.display = 'none';
+            }
+
+            function setActive(index) {
+                const items = dropdown.querySelectorAll('.city-option');
+                items.forEach(el => el.classList.remove('active'));
+                if (index >= 0 && index < items.length) {
+                    items[index].classList.add('active');
+                    items[index].scrollIntoView({ block: 'nearest' });
+                    activeIndex = index;
+                }
+            }
+
+            function selectCity(city) {
+                selectedCity = city;
+                hiddenInput.value = city;
+                searchInput.value = city;
+                const meta = CITY_META[city] || { flag: '📍' };
+                searchInput.value = meta.flag + ' ' + city;
+                dropdown.style.display = 'none';
+                clearBtn.style.display = 'flex';
+                hint.style.display = 'none';
+                wrapper.classList.add('has-value');
+                searchInput.blur();
+            }
+
+            function clearSelection() {
+                selectedCity = '';
+                hiddenInput.value = '';
+                searchInput.value = '';
+                clearBtn.style.display = 'none';
+                hint.style.display = 'block';
+                wrapper.classList.remove('has-value');
+                dropdown.style.display = 'none';
+                searchInput.focus();
+            }
+
+            // Open dropdown on focus
+            searchInput.addEventListener('focus', () => {
+                const q = selectedCity ? '' : searchInput.value;
+                renderDropdown(q);
+            });
+
+            // Filter on input
+            searchInput.addEventListener('input', () => {
+                if (searchInput.value !== (CITY_META[selectedCity]?.flag + ' ' + selectedCity)) {
+                    selectedCity = '';
+                    hiddenInput.value = '';
+                    wrapper.classList.remove('has-value');
+                }
+                renderDropdown(searchInput.value);
+                clearBtn.style.display = searchInput.value ? 'flex' : 'none';
+            });
+
+            // Keyboard navigation
+            searchInput.addEventListener('keydown', (e) => {
+                const items = dropdown.querySelectorAll('.city-option');
+                if (e.key === 'ArrowDown') {
+                    e.preventDefault();
+                    setActive(Math.min(activeIndex + 1, items.length - 1));
+                } else if (e.key === 'ArrowUp') {
+                    e.preventDefault();
+                    setActive(Math.max(activeIndex - 1, 0));
+                } else if (e.key === 'Enter') {
+                    e.preventDefault();
+                    if (activeIndex >= 0 && currentItems[activeIndex]) {
+                        selectCity(currentItems[activeIndex]);
+                    }
+                } else if (e.key === 'Escape') {
+                    dropdown.style.display = 'none';
+                }
+            });
+
+            // Hide on click outside
+            document.addEventListener('mousedown', (e) => {
+                if (!document.getElementById('city-search-group').contains(e.target)) {
+                    dropdown.style.display = 'none';
+                    // Reset display text if no valid selection
+                    if (!selectedCity) searchInput.value = '';
+                }
+            });
+
+            // Clear button
+            clearBtn.addEventListener('click', clearSelection);
+
+            // Prevent form submit if no city chosen
+            document.querySelector('.planner-form').addEventListener('submit', function(e) {
+                if (!hiddenInput.value) {
+                    e.stopImmediatePropagation();
+                    e.preventDefault();
+                    searchInput.focus();
+                    wrapper.classList.add('shake');
+                    setTimeout(() => wrapper.classList.remove('shake'), 600);
+                    alert('Please select a city before generating your itinerary!');
+                }
+            }, true); // capture phase so it runs first
+        })();
+        // ===================== END CITY SEARCH =====================
+
+        function toggleMobileMenu() {
+
+            const menu = document.getElementById('mobile-menu');
+            const btn = document.getElementById('hamburger-btn');
+            menu.classList.toggle('open');
+            btn.classList.toggle('active');
+        }
+
+        document.querySelector('.planner-form').addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            // Check if at least one interest is selected
+            const checked = document.querySelectorAll('input[name="categories"]:checked');
+            if (checked.length === 0) {
+                alert('Please select at least one interest before generating your itinerary!');
+                return;
+            }
+
+            const btn = document.getElementById('submit-btn');
+            btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Fetching your location & planning...';
+            btn.disabled = true;
+            btn.style.opacity = "0.8";
+
+            // Check AI Mode to change loader text
+            const aiModeToggle = document.getElementById('ai_mode');
+            const skeletonTitle = document.querySelector('.skeleton-title-text');
+            if (aiModeToggle && aiModeToggle.checked) {
+                skeletonTitle.innerHTML = 'AI analyzing your preferences... <br><span style="color: #a371f7"><i class="fas fa-magic"></i> Generating smart routes...</span>';
+            } else {
+                skeletonTitle.innerHTML = 'Crafting Your Perfect Itinerary... <br><span>Finding the best spots & local secrets</span>';
+            }
+
+            // Show skeleton loader
+            document.getElementById('skeleton-loader').style.display = 'flex';
+            // Hide main content
+            document.querySelector('.container').style.display = 'none';
+
+            const form = e.target;
+
+            if (navigator.geolocation) {
+                navigator.geolocation.getCurrentPosition(function (position) {
+                    document.getElementById('user_lat').value = position.coords.latitude;
+                    document.getElementById('user_lng').value = position.coords.longitude;
+                    form.submit();
+                }, function (error) {
+                    // Fallback if blocked or error
+                    console.log("Location access denied or error:", error);
+                    form.submit();
+                }, { timeout: 8000 }); // Wait max 8 seconds for location
+            } else {
+                form.submit();
+            }
+        });
+
+        // Typewriter greeting effect
+        (function () {
+            const el = document.getElementById('greeting-typewriter');
+            if (!el) return;
+            const phrases = [
+                "Where would your next adventure be? 🌍",
+                "Ready to plan something unforgettable? ✈️",
+                "The world is waiting — let's explore! 🗺️",
+                "Your perfect trip is just a click away! 🏖️"
+            ];
+            let pi = 0, ci = 0, deleting = false;
+            function type() {
+                const phrase = phrases[pi];
+                if (!deleting) {
+                    el.textContent = phrase.slice(0, ci + 1);
+                    ci++;
+                    if (ci === phrase.length) { deleting = true; setTimeout(type, 2200); return; }
+                } else {
+                    el.textContent = phrase.slice(0, ci - 1);
+                    ci--;
+                    if (ci === 0) { deleting = false; pi = (pi + 1) % phrases.length; }
+                }
+                setTimeout(type, deleting ? 40 : 65);
+            }
+            setTimeout(type, 700);
+        })();
+
+        // User Name Welcome Logic
+        document.addEventListener("DOMContentLoaded", () => {
+            const savedName = localStorage.getItem('exploreease_guest_name');
+            if (savedName) {
+                showGreetingBanner(savedName);
+            } else {
+                document.getElementById('welcome-modal').style.display = 'flex';
+                document.getElementById('guest-name-input').focus();
+            }
+            
+            document.getElementById('guest-name-input').addEventListener('keypress', function (e) {
+                if (e.key === 'Enter') saveName();
+            });
+        });
+
+        function saveName() {
+            let name = document.getElementById('guest-name-input').value.trim();
+            if (!name) name = "Explorer";
+            localStorage.setItem('exploreease_guest_name', name);
+            document.getElementById('welcome-modal').style.display = 'none';
+            showGreetingBanner(name);
+        }
+
+        function promptForName() {
+            const val = localStorage.getItem('exploreease_guest_name');
+            document.getElementById('welcome-modal').style.display = 'flex';
+            document.getElementById('guest-name-input').value = (val && val !== 'Explorer') ? val : '';
+            document.getElementById('guest-name-input').focus();
+        }
+
+        function showGreetingBanner(name) {
+            document.getElementById('greeting-banner').style.display = 'flex';
+            document.getElementById('display-name').textContent = name.charAt(0).toUpperCase() + name.slice(1);
+            document.getElementById('avatar-letter').textContent = name.charAt(0).toUpperCase();
+        }
+    </script>
+    <script type="text/javascript">
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({ pageLanguage: 'en', includedLanguages: 'en,hi,te', layout: google.translate.TranslateElement.InlineLayout.SIMPLE }, 'google_translate_element');
+        }
+    </script>
+    <script type="text/javascript"
+        src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</body>
+
+</html>

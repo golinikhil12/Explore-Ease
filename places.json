@@ -1,0 +1,1341 @@
+{
+  "Warangal": [
+    {
+      "name": "Warangal Fort",
+      "type": "Historical",
+      "map": "https://maps.google.com/?q=Warangal+Fort",
+      "description": "Remnants of the capital of the Kakatiya dynasty, featuring the famous stone gateways.",
+      "duration_hours": 2,
+      "lat": 17.9989,
+      "lng": 79.5841,
+      "best_time": "October to March",
+      "timing": "09:00 AM - 06:00 PM",
+      "entry_fee": "Free",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Pillar_at_Warangal_Fort.jpg/960px-Pillar_at_Warangal_Fort.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Remains_of_Warangal_Fort_10.jpg/960px-Remains_of_Warangal_Fort_10.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Remains_of_Warangal_Fort_2.jpg/960px-Remains_of_Warangal_Fort_2.jpg"
+      ]
+    },
+    {
+      "name": "Bhadrakali Temple",
+      "type": "Temple",
+      "map": "https://maps.google.com/?q=Bhadrakali+Temple+Warangal",
+      "description": "Ancient temple dedicated to Goddess Bhadrakali, situated on a hilltop by a lake.",
+      "duration_hours": 1.5,
+      "lat": 17.9409,
+      "lng": 79.5891,
+      "best_time": "October to March",
+      "timing": "09:00 AM - 06:00 PM",
+      "entry_fee": "Free",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/1_Bhadrakali_Cheruvu%2C_Warangal_2.jpg/960px-1_Bhadrakali_Cheruvu%2C_Warangal_2.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/4_Bhadrakali_Cheruvu%2C_Warangal.jpg/960px-4_Bhadrakali_Cheruvu%2C_Warangal.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Bhadrakali_Temple%2C_Warangal.jpg/960px-Bhadrakali_Temple%2C_Warangal.jpg"
+      ]
+    },
+    {
+      "name": "Thousand Pillar Temple",
+      "type": "Temple",
+      "map": "https://maps.google.com/?q=Thousand+Pillar+Temple",
+      "description": "Historic Hindu temple noted for its elaborately carved pillars.",
+      "duration_hours": 1.5,
+      "lat": 17.9859,
+      "lng": 79.6201,
+      "best_time": "October to March",
+      "timing": "09:00 AM - 06:00 PM",
+      "entry_fee": "₹100 per person",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Nandi_Thousand_Pillar_Temple.jpg/960px-Nandi_Thousand_Pillar_Temple.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Reliefs_and_sculptures_at_the_Thousand_Pillar_Temple%2C_Warangal_11.jpg/960px-Reliefs_and_sculptures_at_the_Thousand_Pillar_Temple%2C_Warangal_11.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Reliefs_and_sculptures_at_the_Thousand_Pillar_Temple%2C_Warangal_20.jpg/960px-Reliefs_and_sculptures_at_the_Thousand_Pillar_Temple%2C_Warangal_20.jpg"
+      ]
+    },
+    {
+      "name": "Kakatiya Musical Garden",
+      "type": "Nature",
+      "map": "https://maps.google.com/?q=Kakatiya+Musical+Garden",
+      "description": "Beautiful garden featuring musical fountains and lush greenery.",
+      "duration_hours": 2,
+      "lat": 17.9369,
+      "lng": 79.5821,
+      "best_time": "October to March",
+      "timing": "09:00 AM - 06:00 PM",
+      "entry_fee": "₹50 per person",
+      "photos": [
+        "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=400&h=300&fit=crop",
+        "https://images.unsplash.com/photo-1605640840469-80fbcdba7179?w=400&h=300&fit=crop",
+        "https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?w=400&h=300&fit=crop"
+      ]
+    },
+    {
+      "name": "Pakhal Lake",
+      "type": "Nature",
+      "map": "https://maps.google.com/?q=Pakhal+Lake",
+      "description": "A man-made lake established in 1213 AD, surrounded by beautiful forests.",
+      "duration_hours": 3,
+      "lat": 17.9259,
+      "lng": 79.5761,
+      "best_time": "October to March",
+      "timing": "09:00 AM - 06:00 PM",
+      "entry_fee": "₹100 per person",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Pakhal_lake.jpg/960px-Pakhal_lake.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Pakhal_lake_%28cropped%29.jpg/960px-Pakhal_lake_%28cropped%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Reflection%21.jpg/960px-Reflection%21.jpg"
+      ]
+    },
+    {
+      "name": "Khush Mahal",
+      "type": "Historical",
+      "map": "https://maps.google.com/?q=Khush+Mahal",
+      "description": "A historic audience hall believed to have been built by the Tughlaqs.",
+      "duration_hours": 1,
+      "lat": 17.9569,
+      "lng": 79.6381,
+      "best_time": "October to March",
+      "timing": "09:00 AM - 06:00 PM",
+      "entry_fee": "₹20 (Indians) / ₹500 (Foreigners)",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Khush_Mahal_or_Sitab_Khan_Palace_near_Warangal_fort_in_Warangal%2C_Telangana_09.jpg/960px-Khush_Mahal_or_Sitab_Khan_Palace_near_Warangal_fort_in_Warangal%2C_Telangana_09.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Khush_Mahal_or_Sitab_Khan_Palace_near_Warangal_fort_in_Warangal%2C_Telangana_12.jpg/960px-Khush_Mahal_or_Sitab_Khan_Palace_near_Warangal_fort_in_Warangal%2C_Telangana_12.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Khush_Mahal_or_Sitab_Khan_Palace_near_Warangal_fort_in_Warangal%2C_Telangana_17.jpg/960px-Khush_Mahal_or_Sitab_Khan_Palace_near_Warangal_fort_in_Warangal%2C_Telangana_17.jpg"
+      ]
+    },
+    {
+      "name": "Ramappa Temple",
+      "type": "Historical",
+      "map": "https://maps.google.com/?q=Ramappa+Temple",
+      "description": "A UNESCO World Heritage site known for its intricate carvings and floating bricks.",
+      "duration_hours": 2,
+      "lat": 18.2592,
+      "lng": 79.9431,
+      "best_time": "October to March",
+      "timing": "06:00 AM - 06:00 PM",
+      "entry_fee": "Free",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Ramappa_Temple_2.jpg/960px-Ramappa_Temple_2.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/A_view_of_Ramappa_Temple_01_cropped.jpg/960px-A_view_of_Ramappa_Temple_01_cropped.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Nandi_seeing_the_Ramappa_Temple%2C_Warangal.jpg/960px-Nandi_seeing_the_Ramappa_Temple%2C_Warangal.jpg"
+      ]
+    },
+    {
+      "name": "Laknavaram Lake",
+      "type": "Nature",
+      "map": "https://maps.google.com/?q=Laknavaram+Lake",
+      "description": "A stunning lake surrounded by green hills, famous for its yellow suspension bridge.",
+      "duration_hours": 3,
+      "lat": 18.1633,
+      "lng": 79.9922,
+      "best_time": "October to March",
+      "timing": "08:00 AM - 05:30 PM",
+      "entry_fee": "₹10 per person",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Laknavaram_bridge_View.jpg/960px-Laknavaram_bridge_View.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/1/16/LaknavaramHangingBridge.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/9/99/View_of_Laknavaram_lake%2C_from_suspension_bridge.jpg"
+      ]
+    }
+  ],
+  "Goa": [
+    {
+      "name": "Baga Beach",
+      "type": "Beach",
+      "map": "https://maps.google.com/?q=Baga+Beach",
+      "description": "Popular beach known for its vibrant nightlife, shacks, and water sports.",
+      "duration_hours": 3,
+      "lat": 15.3353,
+      "lng": 74.147,
+      "best_time": "October to March",
+      "timing": "09:00 AM - 06:00 PM",
+      "entry_fee": "Free",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Baga_Beach%2C_Goa.jpg/960px-Baga_Beach%2C_Goa.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Baga_Beach_25012016.jpg/960px-Baga_Beach_25012016.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Panorama_of_Baga_Beach%2C_Goa.jpg/960px-Panorama_of_Baga_Beach%2C_Goa.jpg"
+      ]
+    },
+    {
+      "name": "Fort Aguada",
+      "type": "Historical",
+      "map": "https://maps.google.com/?q=Fort+Aguada",
+      "description": "Well-preserved 17th-century Portuguese fort standing on Sinquerim Beach.",
+      "duration_hours": 2,
+      "lat": 15.3453,
+      "lng": 74.12,
+      "best_time": "October to March",
+      "timing": "09:00 AM - 06:00 PM",
+      "entry_fee": "Free",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Aguada_Fort_Top_View%2C_North_Goa.jpg/960px-Aguada_Fort_Top_View%2C_North_Goa.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Fort_Aguada_Remote_view_25012016.jpg/960px-Fort_Aguada_Remote_view_25012016.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Taj_Fort_Aguada_Resort.jpg/960px-Taj_Fort_Aguada_Resort.jpg"
+      ]
+    },
+    {
+      "name": "Basilica of Bom Jesus",
+      "type": "Historical",
+      "map": "https://maps.google.com/?q=Basilica+of+Bom+Jesus",
+      "description": "A UNESCO World Heritage site holding the mortal remains of St. Francis Xavier.",
+      "duration_hours": 1.5,
+      "lat": 15.3013,
+      "lng": 74.145,
+      "best_time": "October to March",
+      "timing": "09:00 AM - 06:00 PM",
+      "entry_fee": "Free",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Front_Elevation_of_Basilica_of_Bom_Jesus.jpg/960px-Front_Elevation_of_Basilica_of_Bom_Jesus.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Side_Elevation_of_Basilica_of_Bom_Jesus.jpg/960px-Side_Elevation_of_Basilica_of_Bom_Jesus.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Side_Elevation_of_Basilica_of_Bom_Jesus_%28cropped%29.jpg/960px-Side_Elevation_of_Basilica_of_Bom_Jesus_%28cropped%29.jpg"
+      ]
+    },
+    {
+      "name": "Dudhsagar Falls",
+      "type": "Nature",
+      "map": "https://maps.google.com/?q=Dudhsagar+Falls",
+      "description": "A majestic four-tiered waterfall on the Mandovi River.",
+      "duration_hours": 4,
+      "lat": 15.2703,
+      "lng": 74.137,
+      "best_time": "October to March",
+      "timing": "09:00 AM - 06:00 PM",
+      "entry_fee": "₹100 per person",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Dudhsagar_Falls%2C_Goa_%2851821730751%29.jpg/960px-Dudhsagar_Falls%2C_Goa_%2851821730751%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Dudhsagar_Falls%2C_Goa_%2851822452300%29.jpg/960px-Dudhsagar_Falls%2C_Goa_%2851822452300%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Dudhsagar_falls_Entry_gate_Goa.jpg/960px-Dudhsagar_falls_Entry_gate_Goa.jpg"
+      ]
+    },
+    {
+      "name": "Anjuna Flea Market",
+      "type": "Shopping",
+      "map": "https://maps.google.com/?q=Anjuna+Flea+Market",
+      "description": "Famous weekly market offering clothes, jewelry, and Goan vibes.",
+      "duration_hours": 2.5,
+      "lat": 15.2533,
+      "lng": 74.074,
+      "best_time": "October to March",
+      "timing": "09:00 AM - 06:00 PM",
+      "entry_fee": "Free",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Anjuna%2C_Goa%2C_India%2C_Anjuna_Flea_Market.jpg/960px-Anjuna%2C_Goa%2C_India%2C_Anjuna_Flea_Market.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Anjuna%2C_Goa%2C_India%2C_Anjuna_Flea_Market_2.jpg/960px-Anjuna%2C_Goa%2C_India%2C_Anjuna_Flea_Market_2.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Anjuna_Flea_Market%2C_January%2C_2018-2.jpg/960px-Anjuna_Flea_Market%2C_January%2C_2018-2.jpg"
+      ]
+    },
+    {
+      "name": "Dona Paula",
+      "type": "Nature",
+      "map": "https://maps.google.com/?q=Dona+Paula",
+      "description": "A prominent tourist destination offering great views of the Mormugao Harbour.",
+      "duration_hours": 2,
+      "lat": 15.2753,
+      "lng": 74.113,
+      "best_time": "October to March",
+      "timing": "09:00 AM - 06:00 PM",
+      "entry_fee": "₹100 per person",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/British_Cemetery%2C_Dona_Paula%2C_Goa.jpg/960px-British_Cemetery%2C_Dona_Paula%2C_Goa.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Fishing_Boats_anchored_at_Dona_Paula_%2C_Goa.jpg/960px-Fishing_Boats_anchored_at_Dona_Paula_%2C_Goa.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Radio_transmitter_seen_amidst_trees_in_Goa%2C_en_route_to_Dona_Paula%2C_circa_2006.jpg/960px-Radio_transmitter_seen_amidst_trees_in_Goa%2C_en_route_to_Dona_Paula%2C_circa_2006.jpg"
+      ]
+    },
+    {
+      "name": "Chapora Fort",
+      "type": "Historical",
+      "map": "https://maps.google.com/?q=Chapora+Fort",
+      "description": "Famous from the movie 'Dil Chahta Hai', offering beautiful views of Vagator Beach.",
+      "duration_hours": 1.5,
+      "lat": 15.6059,
+      "lng": 73.7371,
+      "best_time": "Late afternoon",
+      "timing": "09:30 AM - 05:30 PM",
+      "entry_fee": "Free",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Chapora_Fort.jpg/960px-Chapora_Fort.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Chapora_fort_25012016.jpg/960px-Chapora_fort_25012016.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Fort_Chapora_26012016.jpg/960px-Fort_Chapora_26012016.jpg"
+      ]
+    },
+    {
+      "name": "Palolem Beach",
+      "type": "Beach",
+      "map": "https://maps.google.com/?q=Palolem+Beach",
+      "description": "A crescent-shaped beach known for its calm waters and silent noise parties.",
+      "duration_hours": 3,
+      "lat": 15.01,
+      "lng": 74.0232,
+      "best_time": "November to February",
+      "timing": "Anytime",
+      "entry_fee": "Free",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Palolem_Beach.jpg/960px-Palolem_Beach.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Palolem_Beach%2C_South_Goa.jpg/960px-Palolem_Beach%2C_South_Goa.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/e/ed/Palolem_beach.jpg"
+      ]
+    }
+  ],
+  "Mumbai": [
+    {
+      "name": "Gateway of India",
+      "type": "Historical",
+      "map": "https://maps.google.com/?q=Gateway+of+India",
+      "description": "Iconic arch monument built in the early 20th century overlooking the Arabian Sea.",
+      "duration_hours": 1.5,
+      "lat": 19.032,
+      "lng": 72.8417,
+      "best_time": "October to March",
+      "timing": "09:00 AM - 06:00 PM",
+      "entry_fee": "₹20 (Indians) / ₹500 (Foreigners)",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Commemorative_Inscription_for_the_Landing_of_King_George_V_and_Queen_Mary_at_Gateway_of_India%2C_1911.jpg/960px-Commemorative_Inscription_for_the_Landing_of_King_George_V_and_Queen_Mary_at_Gateway_of_India%2C_1911.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Mumbai_03-2016_30_Gateway_of_India.jpg/960px-Mumbai_03-2016_30_Gateway_of_India.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Panoramic_view_of_Taj_Palace_Hotel_and_Taj_Tower_with_the_iconic_Gateway_of_India_in_the_background.jpg/960px-Panoramic_view_of_Taj_Palace_Hotel_and_Taj_Tower_with_the_iconic_Gateway_of_India_in_the_background.jpg"
+      ]
+    },
+    {
+      "name": "Marine Drive",
+      "type": "Nature",
+      "map": "https://maps.google.com/?q=Marine+Drive",
+      "description": "A 3.6-kilometer-long boulevard along the coast, famous as the 'Queen's Necklace'.",
+      "duration_hours": 2,
+      "lat": 19.046,
+      "lng": 72.8397,
+      "best_time": "October to March",
+      "timing": "09:00 AM - 06:00 PM",
+      "entry_fee": "₹50 per person",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Marine_Drive_Mumbai.jpg/960px-Marine_Drive_Mumbai.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Marine_Lines_Mumbai_2021.jpg/960px-Marine_Lines_Mumbai_2021.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Mumbai_03-2016_46_evening_at_Marine_Drive.jpg/960px-Mumbai_03-2016_46_evening_at_Marine_Drive.jpg"
+      ]
+    },
+    {
+      "name": "Elephanta Caves",
+      "type": "Historical",
+      "map": "https://maps.google.com/?q=Elephanta+Caves",
+      "description": "A network of sculpted caves located on Elephanta Island.",
+      "duration_hours": 4,
+      "lat": 19.048,
+      "lng": 72.8867,
+      "best_time": "October to March",
+      "timing": "09:00 AM - 06:00 PM",
+      "entry_fee": "₹20 (Indians) / ₹500 (Foreigners)",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Elephanta_-_Mahesh_Murti.jpg/960px-Elephanta_-_Mahesh_Murti.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Thane_Creek_and_Elephanta_Island_03-2016_-_img19_Elephanta_Caves.jpg/960px-Thane_Creek_and_Elephanta_Island_03-2016_-_img19_Elephanta_Caves.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Thane_Creek_and_Elephanta_Island_03-2016_-_img20_Elephanta_Caves.jpg/960px-Thane_Creek_and_Elephanta_Island_03-2016_-_img20_Elephanta_Caves.jpg"
+      ]
+    },
+    {
+      "name": "Colaba Causeway",
+      "type": "Shopping",
+      "map": "https://maps.google.com/?q=Colaba+Causeway",
+      "description": "Bustling street market offering everything from jewelry to clothes and antiques.",
+      "duration_hours": 2.5,
+      "lat": 19.073,
+      "lng": 72.8597,
+      "best_time": "October to March",
+      "timing": "09:00 AM - 06:00 PM",
+      "entry_fee": "₹50 per person",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Colaba_Causeway%2CMumbai_-_panoramio.jpg/960px-Colaba_Causeway%2CMumbai_-_panoramio.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Colaba_Causeway%2CMumbai_-_panoramio_%281%29.jpg/960px-Colaba_Causeway%2CMumbai_-_panoramio_%281%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Colaba_Causeway_-_panoramio_%282%29.jpg/960px-Colaba_Causeway_-_panoramio_%282%29.jpg"
+      ]
+    },
+    {
+      "name": "Chhatrapati Shivaji Maharaj Vastu Sangrahalaya",
+      "type": "Museum",
+      "map": "https://maps.google.com/?q=CSMVS+Museum",
+      "description": "The premier art and history museum in Mumbai.",
+      "duration_hours": 2.5,
+      "lat": 19.072,
+      "lng": 72.8987,
+      "best_time": "October to March",
+      "timing": "09:00 AM - 06:00 PM",
+      "entry_fee": "Free",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Mumbai_03-2016_34_Prince_of_Wales_Museum_dome.jpg/960px-Mumbai_03-2016_34_Prince_of_Wales_Museum_dome.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Mumbai_03-2016_35_Prince_of_Wales_Museum.jpg/960px-Mumbai_03-2016_35_Prince_of_Wales_Museum.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Prince_of_Wales_Museum%2C_Mumbai_01.jpg/960px-Prince_of_Wales_Museum%2C_Mumbai_01.jpg"
+      ]
+    },
+    {
+      "name": "Siddhivinayak Temple",
+      "type": "Temple",
+      "map": "https://maps.google.com/?q=Siddhivinayak+Temple",
+      "description": "A Hindu temple dedicated to Lord Shri Ganesh.",
+      "duration_hours": 1.5,
+      "lat": 19.056,
+      "lng": 72.8907,
+      "best_time": "October to March",
+      "timing": "09:00 AM - 06:00 PM",
+      "entry_fee": "₹20 (Indians) / ₹500 (Foreigners)",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Img-01_Sri_Siddhivinayak_Jagdish_Mali.tif/lossy-page1-600px-Img-01_Sri_Siddhivinayak_Jagdish_Mali.tif.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Shree_Siddhivinayak_Temple_Mumbai.jpg/960px-Shree_Siddhivinayak_Temple_Mumbai.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/View_of_Siddhivinayak_Temple.jpg/960px-View_of_Siddhivinayak_Temple.jpg"
+      ]
+    },
+    {
+      "name": "Haji Ali Dargah",
+      "type": "Temple",
+      "map": "https://maps.google.com/?q=Haji+Ali+Dargah",
+      "description": "A mosque and dargah located on an islet off the coast of Worli in Mumbai.",
+      "duration_hours": 1.5,
+      "lat": 18.9827,
+      "lng": 72.8089,
+      "best_time": "Evening",
+      "timing": "05:30 AM - 10:00 PM",
+      "entry_fee": "Free",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Haji_Ali_Dargah%2C_Mumbai.jpg/960px-Haji_Ali_Dargah%2C_Mumbai.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Mumbai_03-2016_12_Haji_Ali_Dargah.jpg/960px-Mumbai_03-2016_12_Haji_Ali_Dargah.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Mumbai_03-2016_13_Haji_Ali_Dargah.jpg/960px-Mumbai_03-2016_13_Haji_Ali_Dargah.jpg"
+      ]
+    },
+    {
+      "name": "Sanjay Gandhi National Park",
+      "type": "Nature",
+      "map": "https://maps.google.com/?q=Sanjay+Gandhi+National+Park",
+      "description": "A large protected area in the northern part of Mumbai city.",
+      "duration_hours": 4,
+      "lat": 19.2147,
+      "lng": 72.9106,
+      "best_time": "Morning",
+      "timing": "07:30 AM - 05:30 PM",
+      "entry_fee": "₹64 per adult",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Kanheri_Caves%2C_Sanjay_Gandhi_National_Park.jpg/960px-Kanheri_Caves%2C_Sanjay_Gandhi_National_Park.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Mumbai_03-2016_89_scene_in_Sanjay_Gandhi_National_Park.jpg/960px-Mumbai_03-2016_89_scene_in_Sanjay_Gandhi_National_Park.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Sanjay_Gandhi_National_Park.JPG/960px-Sanjay_Gandhi_National_Park.JPG"
+      ]
+    }
+  ],
+  "Delhi": [
+    {
+      "name": "Red Fort",
+      "type": "Historical",
+      "map": "https://maps.google.com/?q=Red+Fort+Delhi",
+      "description": "Historic fort in old Delhi that served as the main residence of the Mughal Emperors.",
+      "duration_hours": 2.5,
+      "lat": 28.5719,
+      "lng": 77.162,
+      "best_time": "October to March",
+      "timing": "09:00 AM - 06:00 PM",
+      "entry_fee": "₹100 per person",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/20191203_Naubat_Khana%2C_Red_Fort%2C_Delhi_0453_6340_DxO.jpg/960px-20191203_Naubat_Khana%2C_Red_Fort%2C_Delhi_0453_6340_DxO.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/20191203_Naubat_Khana%2C_Red_Fort%2C_Delhi_0456_6348_DxO.jpg/960px-20191203_Naubat_Khana%2C_Red_Fort%2C_Delhi_0456_6348_DxO.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Red_Fort_in_Delhi_03-2016_img3.jpg/960px-Red_Fort_in_Delhi_03-2016_img3.jpg"
+      ]
+    },
+    {
+      "name": "Qutub Minar",
+      "type": "Historical",
+      "map": "https://maps.google.com/?q=Qutub+Minar",
+      "description": "A 73-metre tall tapering tower and UNESCO World Heritage site.",
+      "duration_hours": 2,
+      "lat": 28.5689,
+      "lng": 77.169,
+      "best_time": "October to March",
+      "timing": "09:00 AM - 06:00 PM",
+      "entry_fee": "₹20 (Indians) / ₹500 (Foreigners)",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Qutub_Minar_in_Delhi_03-2016.jpg/960px-Qutub_Minar_in_Delhi_03-2016.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/View_of_Qutub_Minar_%281%29.jpg/960px-View_of_Qutub_Minar_%281%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/View_of_Qutub_Minar_%283%29.jpg/960px-View_of_Qutub_Minar_%283%29.jpg"
+      ]
+    },
+    {
+      "name": "India Gate",
+      "type": "Historical",
+      "map": "https://maps.google.com/?q=India+Gate",
+      "description": "A war memorial located astride the Rajpath at the eastern edge of the 'ceremonial axis'.",
+      "duration_hours": 1.5,
+      "lat": 28.6189,
+      "lng": 77.181,
+      "best_time": "October to March",
+      "timing": "09:00 AM - 06:00 PM",
+      "entry_fee": "₹100 per person",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/20191216_Delhi_Gate%2C_Ajmer_1108_8851.jpg/960px-20191216_Delhi_Gate%2C_Ajmer_1108_8851.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/India_Gate_1_%28New_Delhi%29.jpg/960px-India_Gate_1_%28New_Delhi%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/India_Gate_in_New_Delhi_03-2016.jpg/960px-India_Gate_in_New_Delhi_03-2016.jpg"
+      ]
+    },
+    {
+      "name": "Lotus Temple",
+      "type": "Temple",
+      "map": "https://maps.google.com/?q=Lotus+Temple",
+      "description": "Notable for its flowerlike shape, it is a BahÃ¡'Ã­ House of Worship.",
+      "duration_hours": 1.5,
+      "lat": 28.5869,
+      "lng": 77.214,
+      "best_time": "October to March",
+      "timing": "09:00 AM - 06:00 PM",
+      "entry_fee": "₹20 (Indians) / ₹500 (Foreigners)",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Lotus_Temple-Panoroma-Visit_During_WCI_2016-_IMG_6471.jpg/960px-Lotus_Temple-Panoroma-Visit_During_WCI_2016-_IMG_6471.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Lotus_Temple_in_New_Delhi_03-2016.jpg/960px-Lotus_Temple_in_New_Delhi_03-2016.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Lotus_temple_in_Delhi%2C_India_%282018%29.jpg/960px-Lotus_temple_in_Delhi%2C_India_%282018%29.jpg"
+      ]
+    },
+    {
+      "name": "Chandni Chowk",
+      "type": "Shopping",
+      "map": "https://maps.google.com/?q=Chandni+Chowk",
+      "description": "One of the oldest and busiest markets in Old Delhi.",
+      "duration_hours": 3,
+      "lat": 28.5739,
+      "lng": 77.23,
+      "best_time": "October to March",
+      "timing": "09:00 AM - 06:00 PM",
+      "entry_fee": "Free",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/State_Bank_of_India%2C_Chandni_Chowk_branch%2C_Delhi_02.jpg/960px-State_Bank_of_India%2C_Chandni_Chowk_branch%2C_Delhi_02.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/State_Bank_of_India%2C_Chandni_Chowk_branch%2C_Delhi_03.jpg/960px-State_Bank_of_India%2C_Chandni_Chowk_branch%2C_Delhi_03.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/State_Bank_of_India%2C_Chandni_Chowk_branch%2C_Delhi_04.jpg/960px-State_Bank_of_India%2C_Chandni_Chowk_branch%2C_Delhi_04.jpg"
+      ]
+    },
+    {
+      "name": "National Museum",
+      "type": "Museum",
+      "map": "https://maps.google.com/?q=National+Museum+New+Delhi",
+      "description": "One of the largest museums in India, housing artifacts from the prehistoric era to modern times.",
+      "duration_hours": 3,
+      "lat": 28.6519,
+      "lng": 77.252,
+      "best_time": "October to March",
+      "timing": "09:00 AM - 06:00 PM",
+      "entry_fee": "Free",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/India_national_museum_01.jpg/960px-India_national_museum_01.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Mahakala_-_National_Museum%2C_New_Delhi.jpg/960px-Mahakala_-_National_Museum%2C_New_Delhi.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Neminatha_-_National_Museum%2C_New_Delhi.jpg/960px-Neminatha_-_National_Museum%2C_New_Delhi.jpg"
+      ]
+    },
+    {
+      "name": "Humayun's Tomb",
+      "type": "Historical",
+      "map": "https://maps.google.com/?q=Humayun's+Tomb",
+      "description": "A UNESCO World Heritage site and the first garden-tomb on the Indian subcontinent.",
+      "duration_hours": 2,
+      "lat": 28.5933,
+      "lng": 77.2507,
+      "best_time": "Late afternoon",
+      "timing": "06:00 AM - 06:00 PM",
+      "entry_fee": "₹35 (Indians)",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Humayun%27s_Tomb_Delhi.jpg/960px-Humayun%27s_Tomb_Delhi.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/20191205_Afsarwala_Tomb%2C_Delhi_1051_6789.jpg/960px-20191205_Afsarwala_Tomb%2C_Delhi_1051_6789.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Humayun%27s_Tomb%2C_Delhi_1.jpg/960px-Humayun%27s_Tomb%2C_Delhi_1.jpg"
+      ]
+    },
+    {
+      "name": "Akshardham Temple",
+      "type": "Temple",
+      "map": "https://maps.google.com/?q=Akshardham+Temple",
+      "description": "A massive Hindu temple complex displaying millennia of traditional culture.",
+      "duration_hours": 4,
+      "lat": 28.6127,
+      "lng": 77.2773,
+      "best_time": "Evening for light show",
+      "timing": "09:30 AM - 08:00 PM",
+      "entry_fee": "Free",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Akshardham_Temple%2C_Delhi_India.jpg/960px-Akshardham_Temple%2C_Delhi_India.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/b/bd/Akshardham_Delhi.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/a/a4/Akshardham_Lotus.jpg"
+      ]
+    }
+  ],
+  "Pondicherry": [
+    {
+      "name": "Promenade Beach",
+      "type": "Beach",
+      "map": "https://maps.google.com/?q=Promenade+Beach",
+      "description": "A popular rocky beach with a long stretch for walking and relaxing.",
+      "duration_hours": 2,
+      "lat": 11.9116,
+      "lng": 79.7833,
+      "best_time": "October to March",
+      "timing": "09:00 AM - 06:00 PM",
+      "entry_fee": "₹100 per person",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Beach_Promenade%2C_Pondicherry%2C_India.jpg/960px-Beach_Promenade%2C_Pondicherry%2C_India.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Beach_Promenade_at_Pondicherry_panorama.jpg/960px-Beach_Promenade_at_Pondicherry_panorama.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Pondicherry%2C_Promenade_Beach%2C_Rock_Beach%2C_India.jpg/960px-Pondicherry%2C_Promenade_Beach%2C_Rock_Beach%2C_India.jpg"
+      ]
+    },
+    {
+      "name": "Auroville",
+      "type": "Nature",
+      "map": "https://maps.google.com/?q=Auroville",
+      "description": "An experimental township aimed at human unity, surrounded by lush green forests.",
+      "duration_hours": 4,
+      "lat": 11.8936,
+      "lng": 79.8553,
+      "best_time": "October to March",
+      "timing": "09:00 AM - 06:00 PM",
+      "entry_fee": "Free",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Auroville_-_pondicherry.jpg/960px-Auroville_-_pondicherry.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Auroville_pondicherry.jpg/960px-Auroville_pondicherry.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Landscape_near_Auroville%2C_Pondicherry.jpg/960px-Landscape_near_Auroville%2C_Pondicherry.jpg"
+      ]
+    },
+    {
+      "name": "Sri Aurobindo Ashram",
+      "type": "Temple",
+      "map": "https://maps.google.com/?q=Sri+Aurobindo+Ashram",
+      "description": "A well-known spiritual ashram located in the white town of Pondicherry.",
+      "duration_hours": 1.5,
+      "lat": 11.9326,
+      "lng": 79.7603,
+      "best_time": "October to March",
+      "timing": "09:00 AM - 06:00 PM",
+      "entry_fee": "Free",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Sri_Aurobindo_Ashram%2C_a_spiritual_ashram_of_Sri_Aurobindo_in_Pondicherry_05.jpg/960px-Sri_Aurobindo_Ashram%2C_a_spiritual_ashram_of_Sri_Aurobindo_in_Pondicherry_05.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Sri_Aurobindo_Ashram%2C_a_spiritual_ashram_of_Sri_Aurobindo_in_Pondicherry_16.jpg/960px-Sri_Aurobindo_Ashram%2C_a_spiritual_ashram_of_Sri_Aurobindo_in_Pondicherry_16.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Sri_Aurobindo_Ashram%2C_a_spiritual_ashram_of_Sri_Aurobindo_in_Pondicherry_25.jpg/960px-Sri_Aurobindo_Ashram%2C_a_spiritual_ashram_of_Sri_Aurobindo_in_Pondicherry_25.jpg"
+      ]
+    },
+    {
+      "name": "Puducherry Museum",
+      "type": "Museum",
+      "map": "https://maps.google.com/?q=Puducherry+Museum",
+      "description": "Features a collection of rare bronzes and stone sculptures from the Pallava and Chola dynasties.",
+      "duration_hours": 1.5,
+      "lat": 11.9186,
+      "lng": 79.8303,
+      "best_time": "October to March",
+      "timing": "09:00 AM - 06:00 PM",
+      "entry_fee": "₹50 per person",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Chandikesvara_statue_at_Pondicherry_Museum_11_%28cropped%29.jpg/960px-Chandikesvara_statue_at_Pondicherry_Museum_11_%28cropped%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Durga_Devi_statue_at_Pondicherry_Museum_15.jpg/960px-Durga_Devi_statue_at_Pondicherry_Museum_15.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Statue_at_Pondicherry_Museum_10.jpg/960px-Statue_at_Pondicherry_Museum_10.jpg"
+      ]
+    },
+    {
+      "name": "Paradise Beach",
+      "type": "Beach",
+      "map": "https://maps.google.com/?q=Paradise+Beach+Pondicherry",
+      "description": "Isolated and pristine beach accessible via a short boat ride.",
+      "duration_hours": 3,
+      "lat": 11.9616,
+      "lng": 79.7843,
+      "best_time": "October to March",
+      "timing": "09:00 AM - 06:00 PM",
+      "entry_fee": "₹100 per person",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Image_pondicherry.jpg/960px-Image_pondicherry.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Paradise_beach.jpg/960px-Paradise_beach.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Paradise_beach_in_pondicherry.jpg/960px-Paradise_beach_in_pondicherry.jpg"
+      ]
+    },
+    {
+      "name": "Mission Street",
+      "type": "Shopping",
+      "map": "https://maps.google.com/?q=Mission+Street+Pondicherry",
+      "description": "A popular shopping destination for clothes, leather goods, and handicrafts.",
+      "duration_hours": 2,
+      "lat": 11.9276,
+      "lng": 79.8453,
+      "best_time": "October to March",
+      "timing": "09:00 AM - 06:00 PM",
+      "entry_fee": "₹50 per person",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/ISS014-E-14659_-_View_of_India.jpg/960px-ISS014-E-14659_-_View_of_India.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/ISS014-E-14660_-_View_of_India.jpg/960px-ISS014-E-14660_-_View_of_India.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/ISS014-E-18554_-_View_of_India.jpg/960px-ISS014-E-18554_-_View_of_India.jpg"
+      ]
+    },
+    {
+      "name": "Serenity Beach",
+      "type": "Beach",
+      "map": "https://maps.google.com/?q=Serenity+Beach",
+      "description": "A peaceful beach perfect for surfing and enjoying the breeze.",
+      "duration_hours": 2.5,
+      "lat": 11.9701,
+      "lng": 79.8453,
+      "best_time": "Morning",
+      "timing": "Anytime",
+      "entry_fee": "Free",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Serenity_Beach_Pondy.jpeg/960px-Serenity_Beach_Pondy.jpeg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Serenity_Beach_at_Kottakuppam%2C_Tamil_Nadu_near_Pondicherry_08.jpg/960px-Serenity_Beach_at_Kottakuppam%2C_Tamil_Nadu_near_Pondicherry_08.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Serenity_Beach_at_Kottakuppam%2C_Tamil_Nadu_near_Pondicherry_21.jpg/960px-Serenity_Beach_at_Kottakuppam%2C_Tamil_Nadu_near_Pondicherry_21.jpg"
+      ]
+    },
+    {
+      "name": "Botanical Garden",
+      "type": "Nature",
+      "map": "https://maps.google.com/?q=Botanical+Garden+Pondicherry",
+      "description": "Historical garden established by French colonists with exotic plant species.",
+      "duration_hours": 1.5,
+      "lat": 11.9268,
+      "lng": 79.8228,
+      "best_time": "Afternoon",
+      "timing": "10:00 AM - 05:00 PM",
+      "entry_fee": "₹20 per person",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Pondicherry_Botanical_Garden.jpg/960px-Pondicherry_Botanical_Garden.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Botanical_garden_puducherry%2Cindia.JPG/960px-Botanical_garden_puducherry%2Cindia.JPG",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/The_lonely_bench_at_Botanical_Garden%2C_Pondicherry%2C_India.jpg/960px-The_lonely_bench_at_Botanical_Garden%2C_Pondicherry%2C_India.jpg"
+      ]
+    }
+  ],
+  "Jaipur": [
+    {
+      "name": "Amber Fort",
+      "type": "Historical",
+      "map": "https://maps.google.com/?q=Amber+Fort+Jaipur",
+      "description": "A majestic fort built with red sandstone and marble, offering elephant rides and stunning views.",
+      "duration_hours": 3,
+      "lat": 26.9855,
+      "lng": 75.8513,
+      "best_time": "October to March",
+      "timing": "08:00 AM - 05:30 PM",
+      "entry_fee": "₹100 (Indians) / ₹500 (Foreigners)",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Amber_Fort%2C_Jaipur%2C_20191219_1045_9589.jpg/960px-Amber_Fort%2C_Jaipur%2C_20191219_1045_9589.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Jaipur_03-2016_02_Amber_Fort.jpg/960px-Jaipur_03-2016_02_Amber_Fort.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Jaipur_03-2016_05_Amber_Fort.jpg/960px-Jaipur_03-2016_05_Amber_Fort.jpg"
+      ]
+    },
+    {
+      "name": "Hawa Mahal",
+      "type": "Historical",
+      "map": "https://maps.google.com/?q=Hawa+Mahal",
+      "description": "The 'Palace of Winds', a stunning five-story pyramid-shaped monument with 953 windows.",
+      "duration_hours": 1.5,
+      "lat": 26.9239,
+      "lng": 75.8267,
+      "best_time": "October to March",
+      "timing": "09:00 AM - 04:30 PM",
+      "entry_fee": "₹50 (Indians) / ₹200 (Foreigners)",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/20191218%2C_Hawa_Mahal_%28The_Palace_of_Winds%29_in_Jaipur%2C_1128_9119.jpg/960px-20191218%2C_Hawa_Mahal_%28The_Palace_of_Winds%29_in_Jaipur%2C_1128_9119.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg/960px-East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Hawa_Mahal_%28The_Palace_of_Winds%29_in_Jaipur%2C_20191218_1201_9174.jpg/960px-Hawa_Mahal_%28The_Palace_of_Winds%29_in_Jaipur%2C_20191218_1201_9174.jpg"
+      ]
+    },
+    {
+      "name": "City Palace",
+      "type": "Museum",
+      "map": "https://maps.google.com/?q=City+Palace+Jaipur",
+      "description": "A complex of courtyards, gardens, and buildings right in the center of the Old City.",
+      "duration_hours": 2,
+      "lat": 26.9255,
+      "lng": 75.8236,
+      "best_time": "October to March",
+      "timing": "09:30 AM - 05:00 PM",
+      "entry_fee": "₹200 (Indians) / ₹700 (Foreigners)",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/20191218_Gate%2C_City_Palace%2C_Jaipur%2C_1012_9069.jpg/960px-20191218_Gate%2C_City_Palace%2C_Jaipur%2C_1012_9069.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Jaipur_03-2016_20_City_Palace_complex.jpg/960px-Jaipur_03-2016_20_City_Palace_complex.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Portal%2C_Pitam_Niwas_Chowk%2C_City_Palace%2C_Jaipur%2C_20191218_1000_9059.jpg/960px-Portal%2C_Pitam_Niwas_Chowk%2C_City_Palace%2C_Jaipur%2C_20191218_1000_9059.jpg"
+      ]
+    },
+    {
+      "name": "Jantar Mantar",
+      "type": "Historical",
+      "map": "https://maps.google.com/?q=Jantar+Mantar+Jaipur",
+      "description": "An astronomical observation site built in the early 18th century. Features the world's largest stone sundial.",
+      "duration_hours": 1.5,
+      "lat": 26.9248,
+      "lng": 75.8246,
+      "best_time": "October to March",
+      "timing": "09:00 AM - 04:30 PM",
+      "entry_fee": "₹50 (Indians) / ₹200 (Foreigners)",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/20191218_Jantar_Mantar%2C_Jaipur_0906_8983_DxO.jpg/960px-20191218_Jantar_Mantar%2C_Jaipur_0906_8983_DxO.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Doors_of_Jantar_Mantar.jpg/960px-Doors_of_Jantar_Mantar.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Jaipur_Jantar_Mantar_panorama_2011.jpg/960px-Jaipur_Jantar_Mantar_panorama_2011.jpg"
+      ]
+    },
+    {
+      "name": "Johari Bazaar",
+      "type": "Shopping",
+      "map": "https://maps.google.com/?q=Johari+Bazaar+Jaipur",
+      "description": "Famous market for traditional Jaipuri jewelry, particularly Kundan and Meenakari.",
+      "duration_hours": 2.5,
+      "lat": 26.9213,
+      "lng": 75.8266,
+      "best_time": "Anytime",
+      "timing": "10:00 AM - 08:00 PM",
+      "entry_fee": "Free",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Johari-bazaar_0.jpg/960px-Johari-bazaar_0.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Johari_Bazaar%2C_Jaipur.jpg/960px-Johari_Bazaar%2C_Jaipur.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/5/5f/Johari_Bazar.jpg"
+      ]
+    },
+    {
+      "name": "Nahargarh Fort",
+      "type": "Historical",
+      "map": "https://maps.google.com/?q=Nahargarh+Fort",
+      "description": "A fort that stands on the edge of the Aravalli Hills overlooking the city.",
+      "duration_hours": 2,
+      "lat": 26.9373,
+      "lng": 75.8155,
+      "best_time": "Sunset",
+      "timing": "10:00 AM - 05:30 PM",
+      "entry_fee": "₹50 (Indians)",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Nahargarh_Fort_Jaipur.jpg/960px-Nahargarh_Fort_Jaipur.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/20191218_Fort_Nahargarh%2C_Jaipur_1514_9294.jpg/960px-20191218_Fort_Nahargarh%2C_Jaipur_1514_9294.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/20191218_Fort_Nahargarh%2C_Jaipur_1531_9318_DxO.jpg/960px-20191218_Fort_Nahargarh%2C_Jaipur_1531_9318_DxO.jpg"
+      ]
+    },
+    {
+      "name": "Jal Mahal",
+      "type": "Historical",
+      "map": "https://maps.google.com/?q=Jal+Mahal",
+      "description": "A beautiful palace situated in the middle of the Man Sagar Lake.",
+      "duration_hours": 1,
+      "lat": 26.9535,
+      "lng": 75.8459,
+      "best_time": "Evening",
+      "timing": "View from outside anytime",
+      "entry_fee": "Free",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Jal_Mahal_Jaipur.jpg/960px-Jal_Mahal_Jaipur.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Jaipur_03-2016_39_Jal_Mahal_-_Water_Palace.jpg/960px-Jaipur_03-2016_39_Jal_Mahal_-_Water_Palace.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Jal_Mahal_Palace_in_Jaipur%2C_20191218_1427_9226.jpg/960px-Jal_Mahal_Palace_in_Jaipur%2C_20191218_1427_9226.jpg"
+      ]
+    }
+  ],
+  "Manali": [
+    {
+      "name": "Solang Valley",
+      "type": "Nature",
+      "map": "https://maps.google.com/?q=Solang+Valley",
+      "description": "A stunning valley popular for adventure sports like paragliding, skiing, and zorbing.",
+      "duration_hours": 4,
+      "lat": 32.3166,
+      "lng": 77.1519,
+      "best_time": "December to February for snow",
+      "timing": "09:00 AM - 06:00 PM",
+      "entry_fee": "Free (activities cost extra)",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Bouldering_in_Solang_Valley_-_Manali%2C_India.jpg/960px-Bouldering_in_Solang_Valley_-_Manali%2C_India.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Solang_Valley%2C_Manali.jpg/960px-Solang_Valley%2C_Manali.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Solang_Valley_%2CManali%2C_Himachal_Pardes%2C_India.JPG/960px-Solang_Valley_%2CManali%2C_Himachal_Pardes%2C_India.JPG"
+      ]
+    },
+    {
+      "name": "Hadimba Devi Temple",
+      "type": "Temple",
+      "map": "https://maps.google.com/?q=Hadimba+Devi+Temple",
+      "description": "An ancient cave temple surrounded by a beautiful cedar forest.",
+      "duration_hours": 1.5,
+      "lat": 32.2471,
+      "lng": 77.1776,
+      "best_time": "Summers and early Winters",
+      "timing": "08:00 AM - 06:00 PM",
+      "entry_fee": "Free",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Hadimba_Devi_Temple_-Manali_-Himachal_Pradhesh_-GOPR1352.jpg/960px-Hadimba_Devi_Temple_-Manali_-Himachal_Pradhesh_-GOPR1352.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Hadimba_Devi_Temple_Manali.jpg/960px-Hadimba_Devi_Temple_Manali.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/d/de/Hadimba_Temple%2C_Himachal_Pradesh.jpg"
+      ]
+    },
+    {
+      "name": "Rohtang Pass",
+      "type": "Nature",
+      "map": "https://maps.google.com/?q=Rohtang+Pass",
+      "description": "A high mountain pass offering breathtaking views of glaciers, peaks, and the Lahaul Valley.",
+      "duration_hours": 6,
+      "lat": 32.3716,
+      "lng": 77.2466,
+      "best_time": "May to November",
+      "timing": "Check permits",
+      "entry_fee": "Permit required",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Manali_to_Rohtang_Pass_03.jpg/960px-Manali_to_Rohtang_Pass_03.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Manali_to_Rohtang_Pass_48.jpg/960px-Manali_to_Rohtang_Pass_48.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Snow_Rohtang_Range_Manali_May24_A7CR_00128.jpg/960px-Snow_Rohtang_Range_Manali_May24_A7CR_00128.jpg"
+      ]
+    },
+    {
+      "name": "Mall Road Manali",
+      "type": "Shopping",
+      "map": "https://maps.google.com/?q=Mall+Road+Manali",
+      "description": "The bustling heart of the town, perfect for evening strolls, shopping, and local food.",
+      "duration_hours": 2.5,
+      "lat": 32.2432,
+      "lng": 77.1892,
+      "best_time": "Evenings",
+      "timing": "09:00 AM - 09:00 PM",
+      "entry_fee": "Free",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Durga_Mata_Mandir_at_Mall_Road%2C_Manali.jpg/960px-Durga_Mata_Mandir_at_Mall_Road%2C_Manali.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Mall_Road_-_Manali_01.jpg/960px-Mall_Road_-_Manali_01.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Mall_Road_-_Manali_2014-05-10_2240.JPG/960px-Mall_Road_-_Manali_2014-05-10_2240.JPG"
+      ]
+    },
+    {
+      "name": "Vashisht Hot Water Springs",
+      "type": "Nature",
+      "map": "https://maps.google.com/?q=Vashisht+Temple",
+      "description": "Famous for its natural hot sulfur springs known for their medicinal properties.",
+      "duration_hours": 1.5,
+      "lat": 32.2599,
+      "lng": 77.1888,
+      "best_time": "Early morning",
+      "timing": "07:00 AM - 09:00 PM",
+      "entry_fee": "Free",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Hot_water_spring_in_Kalath%2C_Manali.jpg/960px-Hot_water_spring_in_Kalath%2C_Manali.jpg"
+      ]
+    },
+    {
+      "name": "Jogini Waterfall",
+      "type": "Nature",
+      "map": "https://maps.google.com/?q=Jogini+Waterfall",
+      "description": "A beautiful cascading waterfall accessible via a short scenic trek from Vashisht.",
+      "duration_hours": 3,
+      "lat": 32.2743,
+      "lng": 77.1856,
+      "best_time": "Morning",
+      "timing": "Sunrise to Sunset",
+      "entry_fee": "Free",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Jogini_Falls.jpg/960px-Jogini_Falls.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/JoginiWaterFallsManali.jpg/960px-JoginiWaterFallsManali.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Jogini_falls.jpg/960px-Jogini_falls.jpg"
+      ]
+    },
+    {
+      "name": "Manu Temple",
+      "type": "Temple",
+      "map": "https://maps.google.com/?q=Manu+Temple",
+      "description": "An ancient temple dedicated to Sage Manu, located in Old Manali.",
+      "duration_hours": 1.5,
+      "lat": 32.253,
+      "lng": 77.175,
+      "best_time": "Afternoon",
+      "timing": "06:00 AM - 05:00 PM",
+      "entry_fee": "Free",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Manu_Temple_Manali.jpg/960px-Manu_Temple_Manali.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Independent_Textile_Factory_in_Manali_India._%28Unsplash%29.jpg/960px-Independent_Textile_Factory_in_Manali_India._%28Unsplash%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Manu_Temple_Road%2C_Manali%2C_India_%28Unsplash_Ds6ml8Ft3XA%29.jpg/960px-Manu_Temple_Road%2C_Manali%2C_India_%28Unsplash_Ds6ml8Ft3XA%29.jpg"
+      ]
+    }
+  ],
+  "Bali": [
+    {
+      "name": "Uluwatu Temple",
+      "type": "Temple",
+      "map": "https://maps.google.com/?q=Uluwatu+Temple+Bali",
+      "description": "A magnificent sea temple perched on a cliff, famous for sunset views and traditional Kecak dance.",
+      "duration_hours": 2.5,
+      "lat": -8.829,
+      "lng": 115.084,
+      "best_time": "Late afternoon (for sunset)",
+      "timing": "07:00 AM - 07:00 PM",
+      "entry_fee": "IDR 50,000",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Kuta_Bali_Indonesia_Pura-Luhur-Uluwatu-03.jpg/960px-Kuta_Bali_Indonesia_Pura-Luhur-Uluwatu-03.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Luhur_Uluwatu_Temple%2C_Bali%2C_20220826_0953_1016.jpg/960px-Luhur_Uluwatu_Temple%2C_Bali%2C_20220826_0953_1016.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Macaca_fascicularis%2C_Pura_Luhur_Uluwatu%2C_Bali%2C_20220826_0955_1021.jpg/960px-Macaca_fascicularis%2C_Pura_Luhur_Uluwatu%2C_Bali%2C_20220826_0955_1021.jpg"
+      ]
+    },
+    {
+      "name": "Tegallalang Rice Terrace",
+      "type": "Nature",
+      "map": "https://maps.google.com/?q=Tegallalang+Rice+Terrace",
+      "description": "Stunning, intensely green terraced rice paddies offering scenic photo opportunities.",
+      "duration_hours": 2,
+      "lat": -8.4326,
+      "lng": 115.2796,
+      "best_time": "Early morning or late afternoon",
+      "timing": "06:00 AM - 06:00 PM",
+      "entry_fee": "IDR 15,000",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Rice_terraces%2C_Bali.jpg/960px-Rice_terraces%2C_Bali.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Tegallalang_Rice_Terraces_Bali_1.jpg/960px-Tegallalang_Rice_Terraces_Bali_1.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Tegallalang_rice_terraces_SF0001.jpg/960px-Tegallalang_rice_terraces_SF0001.jpg"
+      ]
+    },
+    {
+      "name": "Sacred Monkey Forest Sanctuary",
+      "type": "Nature",
+      "map": "https://maps.google.com/?q=Monkey+Forest+Ubud",
+      "description": "A nature reserve and Hindu temple complex in Ubud, overrun with long-tailed macaques.",
+      "duration_hours": 2,
+      "lat": -8.519,
+      "lng": 115.259,
+      "best_time": "Morning",
+      "timing": "09:00 AM - 05:00 PM",
+      "entry_fee": "IDR 80,000",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Bali_%E2%80%93_The_Sacred_Monkey_Forest_Sanctuary_%282688747778%29.jpg/960px-Bali_%E2%80%93_The_Sacred_Monkey_Forest_Sanctuary_%282688747778%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/4/41/Bali_%E2%80%93_The_Sacred_Monkey_Forest_Sanctuary_%282688751784%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Bali_%E2%80%93_The_Sacred_Monkey_Forest_Sanctuary_%282688756636%29.jpg/960px-Bali_%E2%80%93_The_Sacred_Monkey_Forest_Sanctuary_%282688756636%29.jpg"
+      ]
+    },
+    {
+      "name": "Seminyak Beach",
+      "type": "Beach",
+      "map": "https://maps.google.com/?q=Seminyak+Beach",
+      "description": "An upscale beach area known for its lively sunsets, beach clubs, and surfing.",
+      "duration_hours": 3,
+      "lat": -8.6946,
+      "lng": 115.158,
+      "best_time": "Late afternoon",
+      "timing": "Anytime",
+      "entry_fee": "Free",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Bali_beach_3.jpg/960px-Bali_beach_3.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Jump%21_%28Petitengget_Beach%2C_Seminyak%2C_Bali%29.jpg/960px-Jump%21_%28Petitengget_Beach%2C_Seminyak%2C_Bali%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Seminyak_Beach_at_sunset.jpg/960px-Seminyak_Beach_at_sunset.jpg"
+      ]
+    },
+    {
+      "name": "Ubud Art Market",
+      "type": "Shopping",
+      "map": "https://maps.google.com/?q=Ubud+Art+Market",
+      "description": "Traditional market offering silk scarves, handmade woven bags, baskets or hats, and local artwork.",
+      "duration_hours": 2,
+      "lat": -8.506,
+      "lng": 115.2625,
+      "best_time": "Early morning for best prices",
+      "timing": "06:00 AM - 06:00 PM",
+      "entry_fee": "Free",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/029_Women_at_Market%2C_Neka_Art_Museum%2C_Ubud%2C_Bali%2C_photograph_by_Anandajoti_Bhikkhu.jpg/960px-029_Women_at_Market%2C_Neka_Art_Museum%2C_Ubud%2C_Bali%2C_photograph_by_Anandajoti_Bhikkhu.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Ubud_Palace_%2816871021830%29.jpg/960px-Ubud_Palace_%2816871021830%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Ubud_Palace_%2817057269171%29.jpg/960px-Ubud_Palace_%2817057269171%29.jpg"
+      ]
+    },
+    {
+      "name": "Tanah Lot",
+      "type": "Temple",
+      "map": "https://maps.google.com/?q=Tanah+Lot",
+      "description": "A rock formation home to the ancient Hindu pilgrimage temple Pura Tanah Lot.",
+      "duration_hours": 2,
+      "lat": -8.6212,
+      "lng": 115.0868,
+      "best_time": "Sunset",
+      "timing": "07:00 AM - 07:00 PM",
+      "entry_fee": "IDR 60,000",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Tanah_Lot_Temple_Bali.jpg/960px-Tanah_Lot_Temple_Bali.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Tanah_Lot%2C_Bali%2C_Indonesia%2C_20220827_0957_1098.jpg/960px-Tanah_Lot%2C_Bali%2C_Indonesia%2C_20220827_0957_1098.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Tanah_Lot%2C_Bali%2C_Indonesia%2C_20220827_1008_1159.jpg/960px-Tanah_Lot%2C_Bali%2C_Indonesia%2C_20220827_1008_1159.jpg"
+      ]
+    },
+    {
+      "name": "Mount Batur",
+      "type": "Nature",
+      "map": "https://maps.google.com/?q=Mount+Batur",
+      "description": "An active volcano known for its popular sunrise trek.",
+      "duration_hours": 5,
+      "lat": -8.2413,
+      "lng": 115.3773,
+      "best_time": "Early Morning Trek",
+      "timing": "24 hours",
+      "entry_fee": "Varies by guide",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Mount_Batur_Sunrise.jpg/960px-Mount_Batur_Sunrise.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Bangly-Regency_Bali_Indonesia_Lake-Batur-01.jpg/960px-Bangly-Regency_Bali_Indonesia_Lake-Batur-01.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Gunung_Batur%2C_Kintamani_MWD_15.jpg/960px-Gunung_Batur%2C_Kintamani_MWD_15.jpg"
+      ]
+    }
+  ],
+  "Agra": [
+    {
+      "name": "Taj Mahal",
+      "type": "Historical",
+      "map": "https://maps.google.com/?q=Taj+Mahal",
+      "description": "An ivory-white marble mausoleum on the right bank of the river Yamuna.",
+      "duration_hours": 3,
+      "lat": 27.1751,
+      "lng": 78.0421,
+      "best_time": "Sunrise",
+      "timing": "06:00 AM - 06:30 PM",
+      "entry_fee": "₹50 (Indians) / ₹1100 (Foreigners)",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Taj_Mahal_%28Edited%29.jpeg/960px-Taj_Mahal_%28Edited%29.jpeg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/El_Taj_Mahal-Agra_India0023.JPG/960px-El_Taj_Mahal-Agra_India0023.JPG",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Taj_Mahal%2C_Agra%2C_India_edit2.jpg/960px-Taj_Mahal%2C_Agra%2C_India_edit2.jpg"
+      ]
+    },
+    {
+      "name": "Agra Fort",
+      "type": "Historical",
+      "map": "https://maps.google.com/?q=Agra+Fort",
+      "description": "A historical fort and former residence of the emperors of the Mughal Dynasty.",
+      "duration_hours": 2,
+      "lat": 27.1795,
+      "lng": 78.0211,
+      "best_time": "Morning",
+      "timing": "06:00 AM - 06:00 PM",
+      "entry_fee": "₹50 (Indians) / ₹650 (Foreigners)",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Agra_Fort%2C_Diwan-i-Am.jpg/960px-Agra_Fort%2C_Diwan-i-Am.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Agra_03-2016_14_Agra_Fort.jpg/960px-Agra_03-2016_14_Agra_Fort.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Agra_Fort_-_Panoramic_views_%288%29.jpg/960px-Agra_Fort_-_Panoramic_views_%288%29.jpg"
+      ]
+    }
+  ],
+  "Udaipur": [
+    {
+      "name": "City Palace",
+      "type": "Historical",
+      "map": "https://maps.google.com/?q=City+Palace+Udaipur",
+      "description": "A palace complex situated in the city of Udaipur, built over a period of nearly 400 years.",
+      "duration_hours": 3,
+      "lat": 24.5764,
+      "lng": 73.6835,
+      "best_time": "Morning",
+      "timing": "09:30 AM - 05:30 PM",
+      "entry_fee": "₹300 Per Person",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/City_Palace%2C_Udaipur_-_Main_Facade_and_Lake_Pichola.jpg/960px-City_Palace%2C_Udaipur_-_Main_Facade_and_Lake_Pichola.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/20191207_City_Palace%2C_Udaipur_1701_7325.jpg/960px-20191207_City_Palace%2C_Udaipur_1701_7325.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/City_Palace%2C_Udaipur%2C_20191207_0501_6900.jpg/960px-City_Palace%2C_Udaipur%2C_20191207_0501_6900.jpg"
+      ]
+    },
+    {
+      "name": "Lake Pichola",
+      "type": "Nature",
+      "map": "https://maps.google.com/?q=Lake+Pichola",
+      "description": "An artificial fresh water lake, created in the year 1362 AD.",
+      "duration_hours": 2,
+      "lat": 24.5724,
+      "lng": 73.6784,
+      "best_time": "Sunset",
+      "timing": "09:00 AM - 06:00 PM",
+      "entry_fee": "₹400 for Boat Ride",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Jag_Mandir_Palace%2C_Lake_Pichola%2C_Udaipur_-_Aug_2019.jpg/960px-Jag_Mandir_Palace%2C_Lake_Pichola%2C_Udaipur_-_Aug_2019.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/20191207_Lake_Pichola%2C_Udaipur%2C_1652_7315.jpg/960px-20191207_Lake_Pichola%2C_Udaipur%2C_1652_7315.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Lake_Pichola_at_sunset%2C_Udaipur%2C_Rajasthan%2C_India.jpg/960px-Lake_Pichola_at_sunset%2C_Udaipur%2C_Rajasthan%2C_India.jpg"
+      ]
+    }
+  ],
+  "Varanasi": [
+    {
+      "name": "Dashashwamedh Ghat",
+      "type": "Temple",
+      "map": "https://maps.google.com/?q=Dashashwamedh+Ghat",
+      "description": "The main ghat in Varanasi on the Ganga River, famous for the evening Ganga Aarti.",
+      "duration_hours": 2,
+      "lat": 25.306,
+      "lng": 83.0107,
+      "best_time": "Evening Aarti",
+      "timing": "24 hours",
+      "entry_fee": "Free",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Varanasi_Ganga_Aarti_at_Dashashwamedh_Ghat.jpg/960px-Varanasi_Ganga_Aarti_at_Dashashwamedh_Ghat.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/DASHASHWAMEDH_GHAT%2C_VARANASI.jpg/960px-DASHASHWAMEDH_GHAT%2C_VARANASI.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Dashashwamedh_Ghat%27s_View_Varanasi.jpg/960px-Dashashwamedh_Ghat%27s_View_Varanasi.jpg"
+      ]
+    },
+    {
+      "name": "Kashi Vishwanath Temple",
+      "type": "Temple",
+      "map": "https://maps.google.com/?q=Kashi+Vishwanath+Temple",
+      "description": "One of the most famous Hindu temples dedicated to Lord Shiva.",
+      "duration_hours": 2,
+      "lat": 25.3109,
+      "lng": 83.0107,
+      "best_time": "Early Morning",
+      "timing": "03:00 AM - 11:00 PM",
+      "entry_fee": "Free",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Kashi_Vishwanath_Temple_Banaras.jpg/960px-Kashi_Vishwanath_Temple_Banaras.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Ganga_Dwar%2C_Gateway_of_Corridor_of_Kashi_Vishwanath_Temple%2C_Varanasi_2.webp/960px-Ganga_Dwar%2C_Gateway_of_Corridor_of_Kashi_Vishwanath_Temple%2C_Varanasi_2.webp.png",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Shri_Kashi_Vishwanath_Temple_2.jpg/960px-Shri_Kashi_Vishwanath_Temple_2.jpg"
+      ]
+    }
+  ],
+  "Munnar": [
+    {
+      "name": "Tea Gardens",
+      "type": "Nature",
+      "map": "https://maps.google.com/?q=Munnar+Tea+Gardens",
+      "description": "Rolling hills covered with emerald-green tea plantations.",
+      "duration_hours": 3,
+      "lat": 10.0889,
+      "lng": 77.0595,
+      "best_time": "Morning",
+      "timing": "Sunrise to Sunset",
+      "entry_fee": "Free",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Munnar_Tea_Plantations_Panorama.jpg/960px-Munnar_Tea_Plantations_Panorama.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Munnar_tea_gardens.jpg/960px-Munnar_tea_gardens.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tea_Gardens_in_Munnar.jpg/960px-Tea_Gardens_in_Munnar.jpg"
+      ]
+    },
+    {
+      "name": "Eravikulam National Park",
+      "type": "Nature",
+      "map": "https://maps.google.com/?q=Eravikulam+National+Park",
+      "description": "A national park taking you along the Western Ghats, home to the endangered Nilgiri Tahr.",
+      "duration_hours": 3,
+      "lat": 10.2018,
+      "lng": 77.0505,
+      "best_time": "Morning",
+      "timing": "07:00 AM - 04:00 PM",
+      "entry_fee": "₹200 (Indians)",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Nilgiri_tahr_at_Eravikulam_National_Park.jpg/960px-Nilgiri_tahr_at_Eravikulam_National_Park.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Eravikulam_National_Park-WUS07186.jpg/960px-Eravikulam_National_Park-WUS07186.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Eravikulam_National_Park-WUS07189.jpg/960px-Eravikulam_National_Park-WUS07189.jpg"
+      ]
+    }
+  ],
+  "Rishikesh": [
+    {
+      "name": "Lakshman Jhula",
+      "type": "Historical",
+      "map": "https://maps.google.com/?q=Lakshman+Jhula",
+      "description": "An iconic suspension bridge across the river Ganges.",
+      "duration_hours": 1,
+      "lat": 30.1265,
+      "lng": 78.3243,
+      "best_time": "Evening",
+      "timing": "24 hours",
+      "entry_fee": "Free",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Lakshman_Jhula_Rishikesh.jpg/960px-Lakshman_Jhula_Rishikesh.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/5/56/Lakshman_Jhula_Hanging_Bridge%2C_Rishikesh%2C_India.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Lakshman_jhula%2C_Rishikesh_2.jpg/960px-Lakshman_jhula%2C_Rishikesh_2.jpg"
+      ]
+    },
+    {
+      "name": "Triveni Ghat",
+      "type": "Temple",
+      "map": "https://maps.google.com/?q=Triveni+Ghat",
+      "description": "The biggest and most prominent ghat in Rishikesh famous for Maha Aarti.",
+      "duration_hours": 2,
+      "lat": 30.1064,
+      "lng": 78.2933,
+      "best_time": "Late Afternoon/Evening",
+      "timing": "24 hours",
+      "entry_fee": "Free",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Ganga_River_View_At_Triveni_Ghat_Rishikesh_14.jpg/960px-Ganga_River_View_At_Triveni_Ghat_Rishikesh_14.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Ganga_Arti_At_Triveni_Ghat_In_Rishikesh.jpg/960px-Ganga_Arti_At_Triveni_Ghat_In_Rishikesh.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Triveni_Ghat%2C_Rishikesh.jpg/960px-Triveni_Ghat%2C_Rishikesh.jpg"
+      ]
+    }
+  ],
+  "Dubai": [
+    {
+      "name": "Burj Khalifa",
+      "type": "Historical",
+      "map": "https://maps.google.com/?q=Burj+Khalifa",
+      "description": "The tallest building in the world with observation decks offering panoramic views.",
+      "duration_hours": 2,
+      "lat": 25.1972,
+      "lng": 55.2744,
+      "best_time": "Sunset",
+      "timing": "10:00 AM - 11:00 PM",
+      "entry_fee": "AED 169",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Burj_Khalifa_Dubai.jpg/960px-Burj_Khalifa_Dubai.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Burj_Khalifa_-_Dubai_Mall_Metro_Station_-_panoramio.jpg/960px-Burj_Khalifa_-_Dubai_Mall_Metro_Station_-_panoramio.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Burj_dubai_3.11.08.jpg/960px-Burj_dubai_3.11.08.jpg"
+      ]
+    },
+    {
+      "name": "The Dubai Mall",
+      "type": "Shopping",
+      "map": "https://maps.google.com/?q=Dubai+Mall",
+      "description": "A massive shopping and entertainment complex.",
+      "duration_hours": 4,
+      "lat": 25.1985,
+      "lng": 55.2796,
+      "best_time": "Anytime",
+      "timing": "10:00 AM - 12:00 AM",
+      "entry_fee": "Free",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Dubai_Mall_interior.jpg/960px-Dubai_Mall_interior.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Dubai_Mall_%2815256674204%29.jpg/960px-Dubai_Mall_%2815256674204%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Dubai_Mall_gallery%2C_6_December_2008.jpg/960px-Dubai_Mall_gallery%2C_6_December_2008.jpg"
+      ]
+    }
+  ],
+  "Paris": [
+    {
+      "name": "Eiffel Tower",
+      "type": "Historical",
+      "map": "https://maps.google.com/?q=Eiffel+Tower",
+      "description": "Wrought-iron lattice tower on the Champ de Mars, the symbol of Paris.",
+      "duration_hours": 3,
+      "lat": 48.8584,
+      "lng": 2.2945,
+      "best_time": "Sunset/Evening",
+      "timing": "09:30 AM - 11:45 PM",
+      "entry_fee": "€28",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Tour_Eiffel_Wikimedia_Commons_%28cropped%29.jpg/960px-Tour_Eiffel_Wikimedia_Commons_%28cropped%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Lightning_striking_the_Eiffel_Tower_-_NOAA.jpg/960px-Lightning_striking_the_Eiffel_Tower_-_NOAA.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Paris_-_The_Eiffel_Tower_in_spring_-_2307.jpg/960px-Paris_-_The_Eiffel_Tower_in_spring_-_2307.jpg"
+      ]
+    },
+    {
+      "name": "Louvre Museum",
+      "type": "Museum",
+      "map": "https://maps.google.com/?q=Louvre+Museum",
+      "description": "The world's most-visited museum and a historic monument in Paris.",
+      "duration_hours": 4,
+      "lat": 48.8606,
+      "lng": 2.3376,
+      "best_time": "Morning",
+      "timing": "09:00 AM - 06:00 PM",
+      "entry_fee": "€17",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Louvre_Museum_Wikimedia_Commons.jpg/960px-Louvre_Museum_Wikimedia_Commons.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Cour_Napol%C3%A9on_at_night_-_Louvre.jpg/960px-Cour_Napol%C3%A9on_at_night_-_Louvre.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Le_Louvre_-_Aile_Richelieu.jpg/960px-Le_Louvre_-_Aile_Richelieu.jpg"
+      ]
+    }
+  ],
+  "Tokyo": [
+    {
+      "name": "Senso-ji",
+      "type": "Temple",
+      "map": "https://maps.google.com/?q=Senso-ji",
+      "description": "Tokyo's oldest temple, and one of its most significant.",
+      "duration_hours": 2,
+      "lat": 35.7148,
+      "lng": 139.7967,
+      "best_time": "Morning",
+      "timing": "06:00 AM - 05:00 PM",
+      "entry_fee": "Free",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Sens%C5%8D-ji_Temple_in_Tokyo.jpg/960px-Sens%C5%8D-ji_Temple_in_Tokyo.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/2024-10-20_Tokyo%2C_Sens%C5%8D-ji_1.jpg/960px-2024-10-20_Tokyo%2C_Sens%C5%8D-ji_1.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/2024-10-20_Tokyo%2C_Sens%C5%8D-ji_5.jpg/960px-2024-10-20_Tokyo%2C_Sens%C5%8D-ji_5.jpg"
+      ]
+    },
+    {
+      "name": "Tokyo Skytree",
+      "type": "Historical",
+      "map": "https://maps.google.com/?q=Tokyo+Skytree",
+      "description": "A broadcasting and observation tower offering spectacular city views.",
+      "duration_hours": 2,
+      "lat": 35.7101,
+      "lng": 139.8107,
+      "best_time": "Evening",
+      "timing": "10:00 AM - 09:00 PM",
+      "entry_fee": "¥2,100",
+      "photos": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Tokyo_Skytree_2012.JPG/960px-Tokyo_Skytree_2012.JPG",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Asahi_Breweries_headquarters_building_with_the_Asahi_Flame_and_Skytree_at_blue_hour_with_full_moon%2C_Sumida-ku%2C_Tokyo%2C_Japan.jpg/960px-Asahi_Breweries_headquarters_building_with_the_Asahi_Flame_and_Skytree_at_blue_hour_with_full_moon%2C_Sumida-ku%2C_Tokyo%2C_Japan.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Tokyo_Skytree_2014_%E2%85%A2.jpg/960px-Tokyo_Skytree_2014_%E2%85%A2.jpg"
+      ]
+    }
+  ]
+}

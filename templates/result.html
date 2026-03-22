@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ city }} Itinerary - ExploreEase</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+        integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://unpkg.com/maplibre-gl@3.6.2/dist/maplibre-gl.css" rel="stylesheet" />
+    <script src="https://unpkg.com/maplibre-gl@3.6.2/dist/maplibre-gl.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sortablejs@latest/Sortable.min.js"></script>
+</head>
+
+<body class="result-body">
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress-bar"></div>
+    <!-- Scroll To Top -->
+    <button id="scroll-top-btn" title="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Dark/Light Mode Toggle -->
+    <button id="theme-toggle" class="theme-toggle" title="Toggle Light/Dark Mode">
+        <i class="fas fa-sun"></i>
+    </button>
+
+    <!-- Translate Widget -->
+    <div class="top-nav-translate">
+        <div id="google_translate_element"></div>
+    </div>
+
+    <div class="header-banner">
+        <a href="/" class="back-link"><i class="fas fa-arrow-left"></i> Back</a>
+        <h1>Your Trip to <span>{{ city }}</span></h1>
+        <p class="subtitle">A personalized smart itinerary created just for you</p>
+        <p class="city-about-text">"{{ city_desc | default('A beautiful city waiting to be explored.') }}"</p>
+        <div class="weather-pill glass-card">{{ weather | default('Weather data unavailable') }}</div>
+
+        <div class="header-actions"
+            style="margin-top: 15px; display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; align-items: center;">
+
+
+
+            {% if how_to_reach %}
+            <a href="{{ how_to_reach }}" target="_blank" class="btn auth-btn glass-btn" style="border-radius: 8px;"><i
+                    class="fas fa-plane" style="margin-right: 5px;"></i> How to
+                Reach</a>
+            {% endif %}
+        </div>
+    </div>
+
+    <main class="container itinerary-container">
+        {% if error_msg %}
+        <div class="glass-card error-card">
+            <h2><i class="fas fa-exclamation-circle"></i> Oops!</h2>
+            <p>{{ error_msg }}</p>
+            <a href="/" class="btn primary-btn mt-4">Try Again</a>
+        </div>
+        {% else %}
+
+        <!-- Smart Travel Alerts -->
+        {% if smart_alerts %}
+        <div class="smart-alerts-container" style="margin-bottom: 20px;">
+            <style>
+                .alert-color-warning {
+                    border-left-color: #ff9800 !important;
+                }
+
+                .alert-color-warning .alert-icon {
+                    color: #ff9800 !important;
+                }
+
+                .alert-color-info {
+                    border-left-color: #2196f3 !important;
+                }
+
+                .alert-color-info .alert-icon {
+                    color: #2196f3 !important;
+                }
+
+                .alert-color-success {
+                    border-left-color: #4caf50 !important;
+                }
+
+                .alert-color-success .alert-icon {
+                    color: #4caf50 !important;
+                }
+
+                .alert-banner-base {
+                    padding: 15px;
+                    border-left: 5px solid;
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                }
+
+                .alert-icon-base {
+                    margin-right: 10px;
+                    font-size: 1.2rem;
+                }
+            </style>
+            {% for alert in smart_alerts %}
+            {% set alert_cat = alert.type if alert.type in ['warning', 'info'] else 'success' %}
+            <div class="alert-banner alert-{{ alert.type }} alert-color-{{ alert_cat }} alert-banner-base glass-card">
+                <div>
+                    <i
+                        class="fas {% if alert.type == 'warning' %}fa-exclamation-triangle{% elif alert.type == 'info' %}fa-info-circle{% else %}fa-check-circle{% endif %} alert-icon alert-icon-base"></i>
+                    <strong>Auto-Alert:</strong> {{ alert.message }}
+                </div>
+                <button onclick="this.parentElement.style.display='none'"
+                    style="background: none; border: none; color: #fff; cursor: pointer; font-size: 1.2rem;"><i
+                        class="fas fa-times"></i></button>
+            </div>
+            {% endfor %}
+        </div>
+        {% endif %}
+
+        <!-- Trip Summary Card -->
+        {% if trip_summary %}
+        <div class="trip-summary glass-card" data-reveal="fade-up" data-delay="1">
+            <h2 class="section-title"><i class="fas fa-chart-pie text-accent"></i> Trip Overview</h2>
+            <div class="summary-grid">
+                <div class="summary-item">
+                    <div class="summary-icon"><i class="fas fa-calendar-alt"></i></div>
+                    <div class="summary-value">{{ trip_summary.days }}</div>
+                    <div class="summary-label">Days</div>
+                </div>
+                <div class="summary-item">
+                    <div class="summary-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <div class="summary-value">{{ trip_summary.places }}</div>
+                    <div class="summary-label">Places</div>
+                </div>
+                <div class="summary-item">
+                    <div class="summary-icon"><i class="fas fa-utensils"></i></div>
+                    <div class="summary-value">{{ trip_summary.meals }}</div>
+                    <div class="summary-label">Meals</div>
+                </div>
+                <div class="summary-item">
+                    <div class="summary-icon"><i class="fas fa-list-check"></i></div>
+                    <div class="summary-value">{{ trip_summary.total_stops }}</div>
+                    <div class="summary-label">Total Stops</div>
+                </div>
+            </div>
+        </div>
+        {% endif %}
+
+        <!-- Budget Estimator -->
+        {% if budget %}
+        <div class="budget-card glass-card" data-reveal="fade-up" data-delay="2">
+            <h2 class="section-title"><i class="fas fa-wallet text-accent"></i> Estimated Budget</h2>
+            <div class="budget-grid">
+                <div class="budget-item">
+                    <i class="fas fa-ticket-alt"></i>
+                    <div>
+                        <span class="budget-label">Entry Fees</span>
+                        <span class="budget-value">₹{{ budget.entry_fees }}</span>
+                    </div>
+                </div>
+                <div class="budget-item">
+                    <i class="fas fa-utensils"></i>
+                    <div>
+                        <span class="budget-label">Food (est.)</span>
+                        <span class="budget-value">₹{{ budget.food }}</span>
+                    </div>
+                </div>
+                <div class="budget-item">
+                    <i class="fas fa-taxi"></i>
+                    <div>
+                        <span class="budget-label">Transport (est.)</span>
+                        <span class="budget-value">₹{{ budget.transport }}</span>
+                    </div>
+                </div>
+                <div class="budget-item budget-total">
+                    <i class="fas fa-coins"></i>
+                    <div>
+                        <span class="budget-label">Total Estimate</span>
+                        <span class="budget-value budget-total-val">₹{{ budget.total }}</span>
+                    </div>
+                </div>
+            </div>
+            <p class="budget-note"><i class="fas fa-info-circle"></i> ~₹{{ budget.per_day }}/day • Excludes
+                accommodation</p>
+        </div>
+        {% endif %}
+
+        <div data-reveal="fade-up"
+            style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-bottom: 30px;">
+            <!-- Packing List -->
+            {% if packing_list %}
+            <div class="glass-card">
+                <h2 class="section-title"><i class="fas fa-suitcase text-accent"></i> Smart Packing List</h2>
+                <ul class="styled-list">
+                    {% for item in packing_list %}
+                    <li><i class="fas fa-check"></i> {{ item }}</li>
+                    {% endfor %}
+                </ul>
+            </div>
+            {% endif %}
+
+            <!-- Smart Transport Guide -->
+            {% if city_transport %}
+            <div class="transport-section glass-card">
+                <h2 class="section-title"><i class="fas fa-bus text-accent"></i> Smart Local Transport</h2>
+                <ul class="styled-list">
+                    {% for mode, info in city_transport.items() %}
+                    <li style="display: flex; gap: 10px; align-items: flex-start; margin-bottom: 8px;">
+                        <i class="fas fa-{% if 'bus' in mode %}bus{% elif 'train' in mode or 'metro' in mode %}train{% elif 'taxi' in mode or 'cab' in mode %}taxi{% elif 'bike' in mode or 'scooter' in mode %}motorcycle{% else %}car{% endif %}"
+                            style="margin-top: 4px; color: var(--accent);"></i>
+                        <div><strong style="text-transform: capitalize; color: #fff;">{{ mode | replace('_', ' ')
+                                }}:</strong> {{ info }}</div>
+                    </li>
+                    {% endfor %}
+                </ul>
+            </div>
+            {% endif %}
+
+            <!-- Events -->
+            {% if events %}
+            <div class="events-section glass-card">
+                <h2 class="section-title"><i class="fas fa-calendar-star text-accent"></i> Local Events</h2>
+                <div class="events-grid">
+                    {% for event in events %}
+                    <div style="border-left: 3px solid var(--accent); padding-left: 10px; margin-bottom: 10px;">
+                        <h4 style="margin: 0; color: var(--accent-light);">{{ event.name }} <span
+                                style="font-size: 0.8em; color: gray;">in {{ event.city }}</span></h4>
+                        <p style="margin: 5px 0 0 0; font-size: 0.9rem;">{{ event.desc }}</p>
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+            {% endif %}
+
+            <!-- Emergency Hub -->
+            {% if emergency_info and emergency_info.police %}
+            <div class="emergency-section glass-card" style="border-color: rgba(255, 69, 58, 0.4);">
+                <h2 class="section-title" style="color: #ff453a;"><i class="fas fa-shield-alt"></i> Emergency Hub</h2>
+                <div style="display: flex; gap: 15px; margin-bottom: 15px;">
+                    <a href="tel:{{ emergency_info.police }}" class="btn"
+                        style="background: rgba(255, 69, 58, 0.1); color: #ff453a; border: 1px solid #ff453a; flex: 1; text-align: center;"><i
+                            class="fas fa-user-shield"></i> Police ({{ emergency_info.police }})</a>
+                    <a href="tel:{{ emergency_info.ambulance }}" class="btn"
+                        style="background: rgba(255, 69, 58, 0.1); color: #ff453a; border: 1px solid #ff453a; flex: 1; text-align: center;"><i
+                            class="fas fa-ambulance"></i> Ambulance ({{ emergency_info.ambulance }})</a>
+                </div>
+                {% if emergency_info.hospitals %}
+                <h4 style="margin: 0 0 10px 0; color: #c9d1d9;">Nearby Hospitals</h4>
+                <ul class="styled-list" style="margin: 0; padding: 0;">
+                    {% for hospital in emergency_info.hospitals %}
+                    <li
+                        style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 8px; margin-bottom: 8px;">
+                        <div>
+                            <span style="display: block; font-weight: 500;">{{ hospital.name }}</span>
+                            <span style="font-size: 0.8rem; color: #8b949e;"><i class="fas fa-phone"></i> {{
+                                hospital.phone }}</span>
+                        </div>
+                        <a href="{{ hospital.map }}" target="_blank" class="btn secondary-btn"
+                            style="padding: 5px 10px; font-size: 0.8rem;"><i class="fas fa-map-marker-alt"></i> Map</a>
+                    </li>
+                    {% endfor %}
+                </ul>
+                {% endif %}
+            </div>
+            {% endif %}
+        </div>
+
+        <div id="map" class="map-container glass-card"></div>
+
+        <div class="timeline">
+            <div class="places-list">
+                {% for item in itinerary %}
+                {% for place in item.places %}
+                {% if place.is_food %}
+                <div class="meal-suggestion glass-card hover-lift">
+                    <div class="meal-main">
+                        <div class="meal-header">
+                            <h4><i class="fas fa-utensils"></i> {{ place.name }}</h4>
+                            <span class="badge category-{{ place.type | lower | replace(' ', '-') }}">{{ place.type
+                                }}</span>
+                        </div>
+                        <p class="meal-desc">{{ place.description }}</p>
+                    </div>
+                    <div class="meal-sidebar">
+                        <span class="time"><i class="far fa-clock"></i> {{ place.time_label }}</span>
+                        <span class="distance"><i class="fas fa-route"></i> {{ place.distance_info }}</span>
+                        {% if place.map %}
+                        <a href="{{ place.map }}" target="_blank" class="btn secondary-btn meal-btn">
+                            <i class="fas fa-map-marked-alt"></i> Go
+                        </a>
+                        {% endif %}
+                        <!-- Ride Booking -->
+                        {% if place.lat and place.lng %}
+                        <div class="ride-links">
+                            <a href="https://m.uber.com/ul/?action=setPickup&dropoff[latitude]={{ place.lat }}&dropoff[longitude]={{ place.lng }}&dropoff[nickname]={{ place.name | urlencode }}"
+                                target="_blank" class="ride-btn uber-btn" title="Book Uber">
+                                <i class="fas fa-car"></i> Uber
+                            </a>
+                            <a href="https://www.rapido.bike/open-app?dest_lat={{ place.lat }}&dest_lng={{ place.lng }}&dest_name={{ place.name | urlencode }}"
+                                target="_blank" class="ride-btn rapido-btn" title="Book Rapido">
+                                <i class="fas fa-motorcycle"></i> Rapido
+                            </a>
+                        </div>
+                        {% endif %}
+                    </div>
+                </div>
+                {% else %}
+                <div class="place-card glass-card hover-lift">
+                    <div class="place-header">
+                        <h3>{{ place.name }}</h3>
+                        <span class="badge category-{{ place.type | lower | replace(' ', '-') }}">{{ place.type
+                            }}</span>
+                    </div>
+
+                    <p class="place-desc">{{ place.description }}</p>
+
+                    <div class="place-meta">
+                        <span class="time"><i class="far fa-clock"></i> {{ place.time_label }}</span>
+                        <span class="duration"><i class="fas fa-hourglass-half"></i> Est. {{ place.duration_hours }}
+                            hrs</span>
+                        <span class="distance"><i class="fas fa-route"></i> {{ place.distance_info }}</span>
+                    </div>
+
+                    <div class="place-details-grid">
+                        <div class="detail-item">
+                            <i class="far fa-calendar-alt"></i>
+                            <div>
+                                <strong>Best Time</strong>
+                                <span>{{ place.best_time | default('N/A') }}</span>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i class="far fa-clock"></i>
+                            <div>
+                                <strong>Timing</strong>
+                                <span>{{ place.timing | default('N/A') }}</span>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-ticket-alt"></i>
+                            <div>
+                                <strong>Entry Fee</strong>
+                                <span>{{ place.entry_fee | default('N/A') }}</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    {% if place.photos %}
+                    <div class="photo-gallery">
+                        {% for photo in place.photos %}
+                        <img src="{{ photo }}" alt="{{ place.name }}" class="gallery-img"
+                            onclick="openLightbox('{{ photo }}', '{{ place.name }}')">
+                        {% endfor %}
+                    </div>
+                    {% endif %}
+
+                    <div class="place-actions">
+                        {% if place.map %}
+                        <a href="{{ place.map }}" target="_blank" class="btn secondary-btn rounded map-btn">
+                            <i class="fas fa-map-marked-alt"></i> Navigate
+                        </a>
+                        {% endif %}
+                        {% if place.lat and place.lng %}
+                        <a href="https://www.google.com/maps/search/restaurants+hotels+attractions+near+{{ place.lat }},{{ place.lng }}"
+                            target="_blank" class="btn secondary-btn rounded map-btn" style="margin-left: 10px;">
+                            <i class="fas fa-search-location"></i> Explore Nearby
+                        </a>
+                        {% endif %}
+                        <!-- Ride Booking -->
+                        {% if place.lat and place.lng %}
+                        <a href="https://m.uber.com/ul/?action=setPickup&dropoff[latitude]={{ place.lat }}&dropoff[longitude]={{ place.lng }}&dropoff[nickname]={{ place.name | urlencode }}"
+                            target="_blank" class="ride-btn uber-btn" style="margin-left: 10px;" title="Book Uber">
+                            <i class="fas fa-car"></i> Uber
+                        </a>
+                        <a href="https://www.rapido.bike/open-app?dest_lat={{ place.lat }}&dest_lng={{ place.lng }}&dest_name={{ place.name | urlencode }}"
+                            target="_blank" class="ride-btn rapido-btn" style="margin-left: 6px;" title="Book Rapido">
+                            <i class="fas fa-motorcycle"></i> Rapido
+                        </a>
+                        {% endif %}
+                    </div>
+                </div>
+                {% endif %}
+                {% endfor %}
+                {% endfor %}
+            </div>
+        </div>
+
+        <!-- Hotel Suggestions -->
+        {% if hotels %}
+        <div class="hotels-section glass-card" data-reveal="fade-up">
+            <h2 class="section-title"><i class="fas fa-hotel text-accent"></i> Recommended Hotels</h2>
+            <div class="hotels-grid">
+                {% for hotel in hotels %}
+                <div class="hotel-card">
+                    <div class="hotel-info">
+                        <h4>{{ hotel.name }}</h4>
+                        <span class="hotel-price"><i class="fas fa-tag"></i> {{ hotel.price_range }}</span>
+                        <span class="hotel-rating"><i class="fas fa-star"></i> {{ hotel.rating }}</span>
+                    </div>
+                    <a href="{{ hotel.map }}" target="_blank" class="btn secondary-btn hotel-btn">
+                        <i class="fas fa-external-link-alt"></i> View
+                    </a>
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+        {% endif %}
+
+        <div class="city-info-section">
+            <div class="info-block glass-card hover-lift" data-reveal="fade-left">
+                <h3><i class="fas fa-utensils text-accent"></i> Local Food Suggestions</h3>
+                <ul class="styled-list">
+                    {% for food in local_foods %}
+                    <li><i class="fas fa-check"></i> {{ food }}</li>
+                    {% endfor %}
+                </ul>
+            </div>
+            <div class="info-block glass-card hover-lift" data-reveal="fade-right">
+                <h3><i class="fas fa-info-circle text-accent"></i> Travel Tips</h3>
+                <ul class="styled-list">
+                    {% for tip in travel_tips %}
+                    <li><i class="fas fa-lightbulb"></i> {{ tip }}</li>
+                    {% endfor %}
+                </ul>
+            </div>
+        </div>
+
+        {% endif %}
+    </main>
+
+    <footer>
+        <p>ExploreEase &copy; 2026. Designed for Smart Travelers.</p>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox-overlay" onclick="closeLightbox(event)">
+        <button class="lightbox-close" onclick="closeLightbox(event)"><i class="fas fa-times"></i></button>
+        <button class="lightbox-nav lightbox-prev" onclick="prevImage(event)"><i
+                class="fas fa-chevron-left"></i></button>
+        <img id="lightbox-img" class="lightbox-img" src="" alt="">
+        <p id="lightbox-caption" class="lightbox-caption"></p>
+        <button class="lightbox-nav lightbox-next" onclick="nextImage(event)"><i
+                class="fas fa-chevron-right"></i></button>
+    </div>
+
+    <!-- Floating AI Chat Assistant -->
+    <div id="ai-chat-widget">
+        <div id="ai-chat-window" class="glass-card" style="display: none; flex-direction: column;">
+            <div id="ai-chat-header"
+                style="display: flex; justify-content: space-between; padding: 10px; border-bottom: 1px solid rgba(255,255,255,0.1);">
+                <span><i class="fas fa-robot text-accent"></i> Travel AI Agent</span>
+                <button onclick="toggleChat()" style="background: none; border: none; color: white; cursor: pointer;"><i
+                        class="fas fa-times"></i></button>
+            </div>
+            <div id="ai-chat-messages"
+                style="flex: 1; padding: 10px; overflow-y: auto; display: flex; flex-direction: column; gap: 10px; font-size: 0.9rem;">
+                <div class="chat-msg ai-msg"
+                    style="background: rgba(163,113,247,0.2); padding: 8px 12px; border-radius: 12px; align-self: flex-start; max-width: 80%;">
+                    Hi! I'm your smart guide for {{ city }}. Ask me about your budget, transport, or weather!</div>
+            </div>
+            <div id="ai-chat-input-area"
+                style="display: flex; padding: 10px; border-top: 1px solid rgba(255,255,255,0.1);">
+                <input type="text" id="ai-chat-input" placeholder="Ask a question..."
+                    onkeypress="if(event.key === 'Enter') sendChatMessage()"
+                    style="flex: 1; padding: 8px; border-radius: 4px; border: none; outline: none; background: rgba(255,255,255,0.1); color: white;">
+                <button onclick="sendChatMessage()"
+                    style="background: var(--accent); color: white; border: none; padding: 0 10px; border-radius: 4px; margin-left: 5px; cursor: pointer;"><i
+                        class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+        <button id="ai-chat-fab" onclick="toggleChat()" class="hover-lift"
+            style="position: fixed; bottom: 30px; right: 30px; width: 60px; height: 60px; border-radius: 50%; background: linear-gradient(135deg, #a371f7, #58a6ff); color: white; border: none; font-size: 1.5rem; cursor: pointer; box-shadow: 0 4px 15px rgba(0,0,0,0.3); z-index: 999; display: flex; align-items: center; justify-content: center;">
+            <i class="fas fa-comment-dots"></i>
+        </button>
+    </div>
+
+    {% if map_markers %}
+    <script id="map-markers-data" type="application/json">
+        {{ map_markers | safe }}
+    </script>
+    {% endif %}
+
+    <script id="transport-data" type="application/json">
+        {{ city_transport | default({}) | tojson | safe }}
+    </script>
+
+    <script>
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            const btn = document.getElementById('hamburger-btn');
+            menu.classList.toggle('open');
+            btn.classList.toggle('active');
+        }
+
+
+        // ===== Drag & Drop Itinerary =====
+        const placesList = document.querySelector('.places-list');
+        if (placesList) {
+            new Sortable(placesList, {
+                animation: 150,
+                ghostClass: 'sortable-ghost',
+                delay: 50,
+                delayOnTouchOnly: true
+            });
+        }
+
+        // ===== Dark / Light Mode Toggle =====
+        const themeToggle = document.getElementById('theme-toggle');
+        const savedTheme = localStorage.getItem('exploreease-theme') || 'dark';
+        if (savedTheme === 'light') {
+            document.body.classList.add('light-mode');
+            themeToggle.innerHTML = '<i class="fas fa-moon"></i>';
+        }
+        themeToggle.addEventListener('click', () => {
+            document.body.classList.toggle('light-mode');
+            const isLight = document.body.classList.contains('light-mode');
+            themeToggle.innerHTML = isLight ? '<i class="fas fa-moon"></i>' : '<i class="fas fa-sun"></i>';
+            localStorage.setItem('exploreease-theme', isLight ? 'light' : 'dark');
+        });
+
+        // ===== Image Lightbox =====
+        const allImages = [];
+        document.querySelectorAll('.gallery-img').forEach(img => {
+            allImages.push({ src: img.src, alt: img.alt });
+        });
+        let currentImageIndex = 0;
+
+        function openLightbox(src, name) {
+            currentImageIndex = allImages.findIndex(img => img.src === src);
+            if (currentImageIndex === -1) currentImageIndex = 0;
+            const lb = document.getElementById('lightbox');
+            document.getElementById('lightbox-img').src = src;
+            document.getElementById('lightbox-caption').textContent = name;
+            lb.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox(e) {
+            if (e.target.classList.contains('lightbox-overlay') || e.target.closest('.lightbox-close')) {
+                document.getElementById('lightbox').classList.remove('active');
+                document.body.style.overflow = '';
+            }
+        }
+
+        function prevImage(e) {
+            e.stopPropagation();
+            currentImageIndex = (currentImageIndex - 1 + allImages.length) % allImages.length;
+            document.getElementById('lightbox-img').src = allImages[currentImageIndex].src;
+            document.getElementById('lightbox-caption').textContent = allImages[currentImageIndex].alt;
+        }
+
+        function nextImage(e) {
+            e.stopPropagation();
+            currentImageIndex = (currentImageIndex + 1) % allImages.length;
+            document.getElementById('lightbox-img').src = allImages[currentImageIndex].src;
+            document.getElementById('lightbox-caption').textContent = allImages[currentImageIndex].alt;
+        }
+
+        // Keyboard navigation for lightbox
+        document.addEventListener('keydown', (e) => {
+            const lb = document.getElementById('lightbox');
+            if (!lb.classList.contains('active')) return;
+            if (e.key === 'Escape') { lb.classList.remove('active'); document.body.style.overflow = ''; }
+            if (e.key === 'ArrowLeft') prevImage(e);
+            if (e.key === 'ArrowRight') nextImage(e);
+        });
+
+        // ===== 3D Map with Animated Route (MapLibre GL JS) =====
+        const mapMarkersDataElement = document.getElementById('map-markers-data');
+        if (mapMarkersDataElement) {
+            const markersData = JSON.parse(mapMarkersDataElement.textContent);
+            if (markersData.length > 0) {
+                const map = new maplibregl.Map({
+                    container: 'map',
+                    style: 'https://basemaps.cartocdn.com/gl/dark-matter-gl-style/style.json', // Free dark map
+                    center: [markersData[0].lng, markersData[0].lat],
+                    zoom: 12,
+                    pitch: 50, // 3D Tilt
+                    bearing: -10,
+                    antialias: true
+                });
+
+                map.on('load', () => {
+                    const coordinates = [];
+                    markersData.forEach((loc, index) => {
+                        const latlng = [loc.lng, loc.lat];
+                        coordinates.push(latlng);
+
+                        // Create beautiful custom marker
+                        const el = document.createElement('div');
+                        el.className = 'custom-map-marker';
+                        el.style.backgroundColor = '#58a6ff';
+                        el.style.width = '14px';
+                        el.style.height = '14px';
+                        el.style.borderRadius = '50%';
+                        el.style.boxShadow = '0 0 12px #58a6ff';
+                        el.style.border = '2px solid white';
+
+                        const popup = new maplibregl.Popup({ offset: 25 }).setHTML(`<div style="color: black; font-family: 'Outfit', sans-serif;"><b>${loc.name}</b><br>${loc.type}</div>`);
+
+                        new maplibregl.Marker({ element: el })
+                            .setLngLat(latlng)
+                            .setPopup(popup)
+                            .addTo(map);
+                    });
+
+                    // Animated route line
+                    if (coordinates.length > 1) {
+                        map.addSource('route', {
+                            'type': 'geojson',
+                            'data': {
+                                'type': 'Feature',
+                                'properties': {},
+                                'geometry': {
+                                    'type': 'LineString',
+                                    'coordinates': [coordinates[0]] // start with just the first point
+                                }
+                            }
+                        });
+
+                        map.addLayer({
+                            'id': 'route',
+                            'type': 'line',
+                            'source': 'route',
+                            'layout': {
+                                'line-join': 'round',
+                                'line-cap': 'round'
+                            },
+                            'paint': {
+                                'line-color': '#a371f7',
+                                'line-width': 4,
+                                'line-dasharray': [2, 1]
+                            }
+                        });
+
+                        // Auto-fit bounds
+                        const bounds = coordinates.reduce(function (bounds, coord) {
+                            return bounds.extend(coord);
+                        }, new maplibregl.LngLatBounds(coordinates[0], coordinates[0]));
+
+                        map.fitBounds(bounds, { padding: 40 });
+
+                        let animIndex = 1;
+                        function animateRoute() {
+                            if (animIndex < coordinates.length) {
+                                const data = map.getSource('route')._data;
+                                data.geometry.coordinates.push(coordinates[animIndex]);
+                                map.getSource('route').setData(data);
+                                animIndex++;
+                                setTimeout(animateRoute, 300);
+                            }
+                        }
+                        setTimeout(animateRoute, 1000);
+                    }
+                });
+            }
+        }
+
+        // ===== AI Chat Assistant Logic =====
+        const chatWindow = document.getElementById('ai-chat-window');
+        const chatMessages = document.getElementById('ai-chat-messages');
+        const chatInput = document.getElementById('ai-chat-input');
+
+        const contextData = {
+            city: "{{ city }}",
+            weather: "{{ weather }}",
+            budget: "{{ budget.total if budget else 'unknown' }}",
+            transport: JSON.parse(document.getElementById('transport-data').textContent || '{}')
+        };
+
+        chatWindow.style.position = 'fixed';
+        chatWindow.style.bottom = '100px';
+        chatWindow.style.right = '30px';
+        chatWindow.style.width = '300px';
+        chatWindow.style.height = '400px';
+        chatWindow.style.zIndex = '999';
+
+        function toggleChat() {
+            chatWindow.style.display = chatWindow.style.display === 'none' ? 'flex' : 'none';
+        }
+
+        function appendMessage(text, isUser) {
+            const msgDiv = document.createElement('div');
+            msgDiv.className = `chat-msg ${isUser ? 'user-msg' : 'ai-msg'}`;
+            msgDiv.style.padding = '8px 12px';
+            msgDiv.style.borderRadius = '12px';
+            msgDiv.style.maxWidth = '80%';
+            msgDiv.style.marginBottom = '5px';
+            msgDiv.style.wordWrap = 'break-word';
+
+            if (isUser) {
+                msgDiv.style.background = 'rgba(255,255,255,0.1)';
+                msgDiv.style.alignSelf = 'flex-end';
+            } else {
+                msgDiv.style.background = 'rgba(163,113,247,0.2)';
+                msgDiv.style.alignSelf = 'flex-start';
+                // replace \n with br
+                text = text.replace(/\n/g, '<br>');
+            }
+
+            msgDiv.innerHTML = text;
+            chatMessages.appendChild(msgDiv);
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+        }
+
+        function sendChatMessage() {
+            const text = chatInput.value.trim();
+            if (!text) return;
+
+            appendMessage(text, true);
+            chatInput.value = '';
+
+            // Show typing indicator
+            const typingDiv = document.createElement('div');
+            typingDiv.className = 'chat-msg ai-msg typing';
+            typingDiv.style.background = 'transparent';
+            typingDiv.style.alignSelf = 'flex-start';
+            typingDiv.innerHTML = '<i class="fas fa-ellipsis-h fa-fade" style="color: #a371f7;"></i>';
+            chatMessages.appendChild(typingDiv);
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+
+            setTimeout(() => {
+                chatMessages.removeChild(typingDiv);
+                const response = getAIResponse(text.toLowerCase());
+                appendMessage(response, false);
+            }, 600);
+        }
+
+        function getAIResponse(text) {
+            if (text.includes("weather") || text.includes("rain") || text.includes("sun")) {
+                return `The current weather in ${contextData.city} is: ${contextData.weather}.`;
+            } else if (text.includes("budget") || text.includes("cost") || text.includes("money") || text.includes("price") || text.includes("expensive")) {
+                return `Your estimated overall budget is ₹${contextData.budget}. This covers entry fees, estimated food, and transport!`;
+            } else if (text.includes("transport") || text.includes("travel") || text.includes("commute") || text.includes("bus") || text.includes("taxi") || text.includes("auto")) {
+                let transText = `Here's how to navigate ${contextData.city}:\n`;
+                const tkeys = Object.keys(contextData.transport);
+                if (tkeys.length > 0) {
+                    for (const key of tkeys) {
+                        transText += `• <b>${key.toUpperCase().replace('_', ' ')}</b>: ${contextData.transport[key]}\n`;
+                    }
+                    return transText;
+                }
+                return `I do not have detailed transport info for this trip, but generally local cabs and walkalble distances are your best friends!`;
+            } else if (text.includes("hello") || text.includes("hi") || text.includes("hey")) {
+                return `Hello! How can I assist you with your trip to ${contextData.city}?`;
+            } else {
+                return `I am an expert local AI. Ask me specifically about the weather, budget estimation, or local transport guidance for your trip!`;
+            }
+        }
+    </script>
+
+    <!-- ===== UNIQUE SCROLL ENGINE ===== -->
+    <script>
+    (function() {
+        /* --- Scroll Progress Bar --- */
+        const bar = document.getElementById('scroll-progress-bar');
+        const topBtn = document.getElementById('scroll-top-btn');
+
+        function onScroll() {
+            const scrollTop = window.scrollY || document.documentElement.scrollTop;
+            const docH = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const pct = docH > 0 ? (scrollTop / docH) * 100 : 0;
+            if (bar) bar.style.width = pct + '%';
+
+            // Scroll-to-top button visibility
+            if (topBtn) {
+                if (scrollTop > 350) topBtn.classList.add('visible');
+                else topBtn.classList.remove('visible');
+            }
+        }
+
+        window.addEventListener('scroll', onScroll, { passive: true });
+        onScroll(); // run once on load
+
+        /* --- Scroll Reveal (IntersectionObserver) --- */
+        const revealEls = document.querySelectorAll('[data-reveal]');
+        if ('IntersectionObserver' in window && revealEls.length) {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('revealed');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+            revealEls.forEach(el => observer.observe(el));
+        } else {
+            // Fallback: show everything immediately
+            revealEls.forEach(el => el.classList.add('revealed'));
+        }
+
+        /* --- Place / Meal cards staggered reveal --- */
+        const placeCards = document.querySelectorAll('.place-card, .meal-suggestion');
+        if ('IntersectionObserver' in window && placeCards.length) {
+            const cardObserver = new IntersectionObserver((entries) => {
+                entries.forEach((entry, i) => {
+                    if (entry.isIntersecting) {
+                        const delay = (parseInt(entry.target.dataset.cardIndex) || 0) * 80;
+                        setTimeout(() => entry.target.classList.add('revealed'), delay);
+                        cardObserver.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.05, rootMargin: '0px 0px -20px 0px' });
+
+            placeCards.forEach((card, i) => {
+                card.setAttribute('data-reveal', 'fade-up');
+                card.setAttribute('data-card-index', i);
+                cardObserver.observe(card);
+            });
+        }
+    })();
+    </script>
+
+    <script type="text/javascript">
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({ pageLanguage: 'en', includedLanguages: 'en,hi,te', layout: google.translate.TranslateElement.InlineLayout.SIMPLE }, 'google_translate_element');
+        }
+    </script>
+    <script type="text/javascript"
+        src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</body>
+
+</html>

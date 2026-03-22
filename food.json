@@ -1,0 +1,418 @@
+{
+  "Warangal": {
+    "breakfast": [
+      {
+        "name": "Hotel Suprabha (Tiffin)",
+        "map": "https://maps.google.com/?q=Hotel+Suprabha+Warangal",
+        "rating": "4.5",
+        "lat": 17.9929,
+        "lng": 79.5461
+      }
+    ],
+    "lunch": [
+      {
+        "name": "Bhavani Mess",
+        "map": "https://maps.google.com/?q=Bhavani+Mess+Warangal",
+        "rating": "4.4",
+        "lat": 17.9249,
+        "lng": 79.6341
+      }
+    ],
+    "dinner": [
+      {
+        "name": "Bayleaf Fine Dining",
+        "map": "https://maps.google.com/?q=Bayleaf+Fine+Dining+Warangal",
+        "rating": "4.6",
+        "lat": 18.0169,
+        "lng": 79.6291
+      }
+    ]
+  },
+  "Goa": {
+    "breakfast": [
+      {
+        "name": "Artjuna Cafe",
+        "map": "https://maps.google.com/?q=Artjuna+Cafe+Goa",
+        "rating": "4.7",
+        "lat": 15.3433,
+        "lng": 74.074
+      }
+    ],
+    "lunch": [
+      {
+        "name": "Vinayak Family Restaurant",
+        "map": "https://maps.google.com/?q=Vinayak+Family+Restaurant+Goa",
+        "rating": "4.8",
+        "lat": 15.3413,
+        "lng": 74.082
+      }
+    ],
+    "dinner": [
+      {
+        "name": "Thalassa",
+        "map": "https://maps.google.com/?q=Thalassa+Goa",
+        "rating": "4.6",
+        "lat": 15.2833,
+        "lng": 74.138
+      }
+    ]
+  },
+  "Mumbai": {
+    "breakfast": [
+      {
+        "name": "Cafe Madras",
+        "map": "https://maps.google.com/?q=Cafe+Madras+Mumbai",
+        "rating": "4.7",
+        "lat": 19.113,
+        "lng": 72.8887
+      }
+    ],
+    "lunch": [
+      {
+        "name": "Britannia & Co.",
+        "map": "https://maps.google.com/?q=Britannia+and+Co+Mumbai",
+        "rating": "4.5",
+        "lat": 19.043,
+        "lng": 72.8657
+      }
+    ],
+    "dinner": [
+      {
+        "name": "Leopold Cafe",
+        "map": "https://maps.google.com/?q=Leopold+Cafe+Mumbai",
+        "rating": "4.4",
+        "lat": 19.041,
+        "lng": 72.8277
+      }
+    ]
+  },
+  "Delhi": {
+    "breakfast": [
+      {
+        "name": "Saravana Bhavan",
+        "map": "https://maps.google.com/?q=Saravana+Bhavan+Delhi",
+        "rating": "4.6",
+        "lat": 28.5769,
+        "lng": 77.231
+      }
+    ],
+    "lunch": [
+      {
+        "name": "Karim's",
+        "map": "https://maps.google.com/?q=Karims+Delhi",
+        "rating": "4.5",
+        "lat": 28.5739,
+        "lng": 77.24
+      }
+    ],
+    "dinner": [
+      {
+        "name": "Indian Accent",
+        "map": "https://maps.google.com/?q=Indian+Accent+Delhi",
+        "rating": "4.9",
+        "lat": 28.6189,
+        "lng": 77.205
+      }
+    ]
+  },
+  "Pondicherry": {
+    "breakfast": [
+      {
+        "name": "Cafe des Arts",
+        "map": "https://maps.google.com/?q=Cafe+des+Arts+Pondicherry",
+        "rating": "4.6",
+        "lat": 11.9786,
+        "lng": 79.7893
+      }
+    ],
+    "lunch": [
+      {
+        "name": "Villa Shanti",
+        "map": "https://maps.google.com/?q=Villa+Shanti+Pondicherry",
+        "rating": "4.5",
+        "lat": 11.9066,
+        "lng": 79.8233
+      }
+    ],
+    "dinner": [
+      {
+        "name": "Coromandel Cafe",
+        "map": "https://maps.google.com/?q=Coromandel+Cafe+Pondicherry",
+        "rating": "4.7",
+        "lat": 11.9896,
+        "lng": 79.8283
+      }
+    ]
+  },
+  "Jaipur": {
+    "breakfast": [
+      {
+        "name": "Rawat Mishtan Bhandar",
+        "map": "https://maps.google.com/?q=Rawat+Mishtan+Bhandar+Jaipur",
+        "rating": "4.6",
+        "lat": 26.9196,
+        "lng": 75.7981
+      }
+    ],
+    "lunch": [
+      {
+        "name": "Laxmi Mishtan Bhandar (LMB)",
+        "map": "https://maps.google.com/?q=LMB+Jaipur",
+        "rating": "4.2",
+        "lat": 26.9216,
+        "lng": 75.8267
+      }
+    ],
+    "dinner": [
+      {
+        "name": "Chokhi Dhani",
+        "map": "https://maps.google.com/?q=Chokhi+Dhani+Jaipur",
+        "rating": "4.7",
+        "lat": 26.7667,
+        "lng": 75.8207
+      }
+    ]
+  },
+  "Manali": {
+    "breakfast": [
+      {
+        "name": "Cafe 1947",
+        "map": "https://maps.google.com/?q=Cafe+1947+Manali",
+        "rating": "4.5",
+        "lat": 32.259,
+        "lng": 77.173
+      }
+    ],
+    "lunch": [
+      {
+        "name": "Johnson's Cafe",
+        "map": "https://maps.google.com/?q=Johnsons+Cafe+Manali",
+        "rating": "4.4",
+        "lat": 32.2452,
+        "lng": 77.1852
+      }
+    ],
+    "dinner": [
+      {
+        "name": "The Lazy Dog",
+        "map": "https://maps.google.com/?q=The+Lazy+Dog+Manali",
+        "rating": "4.6",
+        "lat": 32.2514,
+        "lng": 77.1824
+      }
+    ]
+  },
+  "Bali": {
+    "breakfast": [
+      {
+        "name": "Kynd Community",
+        "map": "https://maps.google.com/?q=Kynd+Community+Bali",
+        "rating": "4.7",
+        "lat": -8.6756,
+        "lng": 115.1578
+      }
+    ],
+    "lunch": [
+      {
+        "name": "Naughty Nuri's Warung",
+        "map": "https://maps.google.com/?q=Naughty+Nuris+Ubud",
+        "rating": "4.6",
+        "lat": -8.4908,
+        "lng": 115.2536
+      }
+    ],
+    "dinner": [
+      {
+        "name": "La Lucciola",
+        "map": "https://maps.google.com/?q=La+Lucciola+Bali",
+        "rating": "4.5",
+        "lat": -8.6823,
+        "lng": 115.1557
+      }
+    ]
+  },
+  "Agra": {
+    "breakfast": [
+      {
+        "name": "Bedai and Jalebi",
+        "lat": 27.1766,
+        "lng": 78.0081
+      }
+    ],
+    "lunch": [
+      {
+        "name": "Mughlai Cuisine",
+        "lat": 27.1645,
+        "lng": 78.0267
+      }
+    ],
+    "dinner": [
+      {
+        "name": "Petha & Chaat",
+        "lat": 27.1751,
+        "lng": 78.0421
+      }
+    ]
+  },
+  "Udaipur": {
+    "breakfast": [
+      {
+        "name": "Poha & Kachori",
+        "lat": 24.571,
+        "lng": 73.6895
+      }
+    ],
+    "lunch": [
+      {
+        "name": "Rajasthani Thali",
+        "lat": 24.5854,
+        "lng": 73.6811
+      }
+    ],
+    "dinner": [
+      {
+        "name": "Lal Maas",
+        "lat": 24.5926,
+        "lng": 73.6843
+      }
+    ]
+  },
+  "Varanasi": {
+    "breakfast": [
+      {
+        "name": "Kachori Sabzi & Jalebi",
+        "lat": 25.3115,
+        "lng": 83.0108
+      }
+    ],
+    "lunch": [
+      {
+        "name": "Banarasi Thali",
+        "lat": 25.3056,
+        "lng": 82.9982
+      }
+    ],
+    "dinner": [
+      {
+        "name": "Malaiyyo & Chaat",
+        "lat": 25.3176,
+        "lng": 83.0033
+      }
+    ]
+  },
+  "Munnar": {
+    "breakfast": [
+      {
+        "name": "Appam with Stew",
+        "lat": 10.0889,
+        "lng": 77.0595
+      }
+    ],
+    "lunch": [
+      {
+        "name": "Kerala Meals with Fish Fry",
+        "lat": 10.0911,
+        "lng": 77.0622
+      }
+    ],
+    "dinner": [
+      {
+        "name": "Malabar Biryani",
+        "lat": 10.0855,
+        "lng": 77.0611
+      }
+    ]
+  },
+  "Rishikesh": {
+    "breakfast": [
+      {
+        "name": "Aloo Puri",
+        "lat": 30.1085,
+        "lng": 78.2917
+      }
+    ],
+    "lunch": [
+      {
+        "name": "Ayurvedic Ayurvedic Thali",
+        "lat": 30.1265,
+        "lng": 78.3243
+      }
+    ],
+    "dinner": [
+      {
+        "name": "North Indian Vegetarian",
+        "lat": 30.1154,
+        "lng": 78.3031
+      }
+    ]
+  },
+  "Dubai": {
+    "breakfast": [
+      {
+        "name": "Balaleet",
+        "lat": 25.2644,
+        "lng": 55.2977
+      }
+    ],
+    "lunch": [
+      {
+        "name": "Shawarma & Hummus",
+        "lat": 25.1985,
+        "lng": 55.2796
+      }
+    ],
+    "dinner": [
+      {
+        "name": "Al Machboos",
+        "lat": 25.0657,
+        "lng": 55.1404
+      }
+    ]
+  },
+  "Paris": {
+    "breakfast": [
+      {
+        "name": "Croissant & Café au lait",
+        "lat": 48.8566,
+        "lng": 2.3522
+      }
+    ],
+    "lunch": [
+      {
+        "name": "Baguette Sandwich",
+        "lat": 48.8606,
+        "lng": 2.3376
+      }
+    ],
+    "dinner": [
+      {
+        "name": "Steak Frites",
+        "lat": 48.8584,
+        "lng": 2.2945
+      }
+    ]
+  },
+  "Tokyo": {
+    "breakfast": [
+      {
+        "name": "Onigiri & Miso Soup",
+        "lat": 35.6895,
+        "lng": 139.6917
+      }
+    ],
+    "lunch": [
+      {
+        "name": "Sushi",
+        "lat": 35.6762,
+        "lng": 139.6503
+      }
+    ],
+    "dinner": [
+      {
+        "name": "Ramen",
+        "lat": 35.7101,
+        "lng": 139.8107
+      }
+    ]
+  }
+}

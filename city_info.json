@@ -1,0 +1,211 @@
+{
+  "Warangal": {
+    "local_foods": [
+      "Sarva Pindi",
+      "Orugallu Gudalu",
+      "Karijelu",
+      "Gongura Pachadi"
+    ],
+    "travel_tips": [
+      "Carry an umbrella during summer as temperatures can soar.",
+      "Hire a local guide to fully understand the Kakatiya history.",
+      "Best traveled via auto-rickshaws within the city."
+    ]
+  },
+  "Goa": {
+    "local_foods": [
+      "Goan Fish Curry",
+      "Pork Vindaloo",
+      "Bebinca",
+      "Feni"
+    ],
+    "travel_tips": [
+      "Rent a scooter for the cheapest and best way to explore.",
+      "Always respect local beach rules and avoid entering the water at night.",
+      "Carry sunscreen and stay hydrated."
+    ]
+  },
+  "Mumbai": {
+    "local_foods": [
+      "Vada Pav",
+      "Pav Bhaji",
+      "Misal Pav",
+      "Bombay Sandwich"
+    ],
+    "travel_tips": [
+      "Use the Mumbai local trains but avoid peak hours (7-10 AM, 5-8 PM).",
+      "Keep belongings safe in crowded markets.",
+      "Always carry some cash for street food."
+    ]
+  },
+  "Delhi": {
+    "local_foods": [
+      "Chole Bhature",
+      "Aloo Tikki",
+      "Butter Chicken",
+      "Parathas in paranthe wali gali"
+    ],
+    "travel_tips": [
+      "The Delhi Metro is the safest and fastest way to get around.",
+      "Bargain hard when shopping in local markets like Chandni Chowk.",
+      "Air quality can be poor in winter, carry a mask."
+    ]
+  },
+  "Pondicherry": {
+    "local_foods": [
+      "Croissants",
+      "Crepes",
+      "South Indian Seafood",
+      "Bouillabaisse"
+    ],
+    "travel_tips": [
+      "Rent a bicycle to explore the French Quarter slowly.",
+      "Visit Auroville early in the morning.",
+      "Respect the silence policy near the Sri Aurobindo Ashram."
+    ]
+  },
+  "Agra": {
+    "local_foods": [
+      "Petha",
+      "Bedai",
+      "Mughlai Chicken"
+    ],
+    "travel_tips": [
+      "Beware of overly aggressive tour guides near Taj.",
+      "Visit Taj Mahal early at sunrise to beat crowds."
+    ],
+    "hotels": [
+        {"name": "Taj Hotel & Convention Centre", "rating": "4.8", "price_range": "₹12K - ₹20K", "map": "https://maps.google.com/?q=Taj+Hotel+Agra"},
+        {"name": "The Oberoi Amarvilas", "rating": "5.0", "price_range": "₹40K+", "map": "https://maps.google.com/?q=The+Oberoi+Amarvilas"},
+        {"name": "ITC Mughal", "rating": "4.6", "price_range": "₹8K - ₹15K", "map": "https://maps.google.com/?q=ITC+Mughal+Agra"}
+    ],
+    "avg_food_cost": 800,
+    "avg_transport_cost": 400
+  },
+  "Udaipur": {
+    "local_foods": [
+      "Dal Baati Churma",
+      "Laal Maas",
+      "Mirchi Bada"
+    ],
+    "travel_tips": [
+      "Book boat rides in advance during season.",
+      "Wear comfortable shoes for palaces."
+    ],
+    "hotels": [
+        {"name": "Taj Lake Palace", "rating": "4.9", "price_range": "₹50K+", "map": "https://maps.google.com/?q=Taj+Lake+Palace"},
+        {"name": "The Leela Palace", "rating": "4.9", "price_range": "₹45K+", "map": "https://maps.google.com/?q=The+Leela+Palace+Udaipur"},
+        {"name": "Trident Udaipur", "rating": "4.7", "price_range": "₹15K - ₹25K", "map": "https://maps.google.com/?q=Trident+Udaipur"}
+    ],
+    "avg_food_cost": 1200,
+    "avg_transport_cost": 500
+  },
+  "Varanasi": {
+    "local_foods": [
+      "Kachori Sabzi",
+      "Malaiyyo",
+      "Banarasi Paan"
+    ],
+    "travel_tips": [
+      "Respect the spiritual nature of the ghats.",
+      "Take an early morning boat ride."
+    ],
+    "hotels": [
+        {"name": "BrijRama Palace", "rating": "4.8", "price_range": "₹18K+", "map": "https://maps.google.com/?q=BrijRama+Palace"},
+        {"name": "Taj Ganges", "rating": "4.6", "price_range": "₹12K+", "map": "https://maps.google.com/?q=Taj+Ganges+Varanasi"},
+        {"name": "Amritara Suryauday Haveli", "rating": "4.5", "price_range": "₹10K+", "map": "https://maps.google.com/?q=Amritara+Suryauday+Haveli"}
+    ],
+    "avg_food_cost": 600,
+    "avg_transport_cost": 300
+  },
+  "Munnar": {
+    "local_foods": [
+      "Idiyappam with Egg Curry",
+      "Kerala Prawn Curry",
+      "Puttu and Kadala Curry"
+    ],
+    "travel_tips": [
+      "Carry a light jacket round the year.",
+      "Beware of leeches during treks."
+    ],
+    "hotels": [
+        {"name": "Blanket Hotel and Spa", "rating": "4.7", "price_range": "₹8K - ₹15K", "map": "https://maps.google.com/?q=Blanket+Hotel+and+Spa"},
+        {"name": "Windermere Estate", "rating": "4.8", "price_range": "₹12K+", "map": "https://maps.google.com/?q=Windermere+Estate"},
+        {"name": "The Panoramic Getaway", "rating": "4.6", "price_range": "₹10K+", "map": "https://maps.google.com/?q=The+Panoramic+Getaway"}
+    ],
+    "avg_food_cost": 900,
+    "avg_transport_cost": 600
+  },
+  "Rishikesh": {
+    "local_foods": [
+      "Aloo Poori",
+      "Chole Bhature",
+      "Masala Chai"
+    ],
+    "travel_tips": [
+      "Alcohol and non-veg food are strictly prohibited in the holy city.",
+      "Book rafting in advance."
+    ],
+    "hotels": [
+        {"name": "Aloha On The Ganges", "rating": "4.5", "price_range": "₹8K - ₹14K", "map": "https://maps.google.com/?q=Aloha+On+The+Ganges"},
+        {"name": "Taj Rishikesh Resort", "rating": "4.8", "price_range": "₹35K+", "map": "https://maps.google.com/?q=Taj+Rishikesh+Resort"},
+        {"name": "The Roseate Ganges", "rating": "4.7", "price_range": "₹28K+", "map": "https://maps.google.com/?q=The+Roseate+Ganges"}
+    ],
+    "avg_food_cost": 700,
+    "avg_transport_cost": 400
+  },
+  "Dubai": {
+    "local_foods": [
+      "Shawarma",
+      "Al Harees",
+      "Luqaimat"
+    ],
+    "travel_tips": [
+      "Dress modestly in public places.",
+      "Use the Metro; it's very efficient."
+    ],
+    "hotels": [
+        {"name": "Burj Al Arab", "rating": "4.9", "price_range": "AED 5000+", "map": "https://maps.google.com/?q=Burj+Al+Arab"},
+        {"name": "Atlantis, The Palm", "rating": "4.7", "price_range": "AED 2000+", "map": "https://maps.google.com/?q=Atlantis+The+Palm"},
+        {"name": "JW Marriott Marquis", "rating": "4.6", "price_range": "AED 800+", "map": "https://maps.google.com/?q=JW+Marriott+Marquis+Dubai"}
+    ],
+    "avg_food_cost": 3000,
+    "avg_transport_cost": 1000
+  },
+  "Paris": {
+    "local_foods": [
+      "Croissants",
+      "Macarons",
+      "Escargots"
+    ],
+    "travel_tips": [
+      "Learn basic French greetings.",
+      "Beware of pickpockets near tourist attractions."
+    ],
+    "hotels": [
+        {"name": "Hôtel Ritz Paris", "rating": "4.9", "price_range": "€1500+", "map": "https://maps.google.com/?q=Ritz+Paris"},
+        {"name": "Four Seasons Hotel George V", "rating": "4.8", "price_range": "€1700+", "map": "https://maps.google.com/?q=Four+Seasons+George+V"},
+        {"name": "Le Meurice", "rating": "4.7", "price_range": "€1200+", "map": "https://maps.google.com/?q=Le+Meurice"}
+    ],
+    "avg_food_cost": 4500,
+    "avg_transport_cost": 1500
+  },
+  "Tokyo": {
+    "local_foods": [
+      "Sushi",
+      "Ramen",
+      "Tempura"
+    ],
+    "travel_tips": [
+      "Get a Suica or Pasmo card for transit.",
+      "Tipping is not customary in Japan."
+    ],
+    "hotels": [
+        {"name": "Park Hyatt Tokyo", "rating": "4.7", "price_range": "¥80,000+", "map": "https://maps.google.com/?q=Park+Hyatt+Tokyo"},
+        {"name": "The Ritz-Carlton, Tokyo", "rating": "4.8", "price_range": "¥100,000+", "map": "https://maps.google.com/?q=Ritz-Carlton+Tokyo"},
+        {"name": "Aman Tokyo", "rating": "4.9", "price_range": "¥150,000+", "map": "https://maps.google.com/?q=Aman+Tokyo"}
+    ],
+    "avg_food_cost": 3500,
+    "avg_transport_cost": 1200
+  }
+}

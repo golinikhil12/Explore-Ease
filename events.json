@@ -1,0 +1,188 @@
+{
+  "Mumbai": {
+    "January": [
+      {
+        "name": "Mumbai Marathon",
+        "desc": "A major annual international marathon held in Mumbai in January."
+      }
+    ],
+    "February": [
+      {
+        "name": "Elephanta Festival",
+        "desc": "A vibrant celebration of Indian classical music and dance on Elephanta Island."
+      }
+    ],
+    "August": [
+      {
+        "name": "Ganesh Chaturthi",
+        "desc": "The largest festival in Mumbai featuring massive idol processions."
+      }
+    ],
+    "September": [
+      {
+        "name": "Ganesh Chaturthi",
+        "desc": "The largest festival in Mumbai featuring massive idol processions."
+      }
+    ],
+    "October": [
+      {
+        "name": "Navratri",
+        "desc": "Nine nights of energetic Dandiya and Garba dances across the city."
+      }
+    ]
+  },
+  "Delhi": {
+    "January": [
+      {
+        "name": "Republic Day Parade",
+        "desc": "A spectacular showcase of India's cultural and military heritage on Rajpath."
+      }
+    ],
+    "February": [
+      {
+        "name": "Surajkund Crafts Mela",
+        "desc": "A massive fair celebrating Indian crafts, arts, and handlooms."
+      }
+    ],
+    "October": [
+      {
+        "name": "Diwali",
+        "desc": "The festival of lights, celebrated with grand decorations and sweets."
+      }
+    ],
+    "November": [
+      {
+        "name": "India International Trade Fair",
+        "desc": "A premier exhibition held at Pragati Maidan."
+      }
+    ]
+  },
+  "Goa": {
+    "February": [
+      {
+        "name": "Goa Carnival",
+        "desc": "A spectacular Portuguese-style carnival with floats, music, and dancing."
+      }
+    ],
+    "November": [
+      {
+        "name": "IFFI",
+        "desc": "International Film Festival of India, attracting global cinema enthusiasts."
+      }
+    ],
+    "December": [
+      {
+        "name": "Sunburn Festival",
+        "desc": "Asia's largest electronic dance music festival held at the beaches."
+      },
+      {
+        "name": "Christmas",
+        "desc": "Grand celebrations in churches and streets with midnight masses."
+      }
+    ]
+  },
+  "Warangal": {
+    "January": [
+      {
+        "name": "Sammakka Sarakka Jatara",
+        "desc": "A massive tribal festival honoring goddesses, held bi-annually."
+      }
+    ],
+    "February": [
+      {
+        "name": "Kakatiya Festival",
+        "desc": "A cultural festival celebrating the art, architecture, and heritage of the Kakatiya dynasty."
+      }
+    ],
+    "October": [
+      {
+        "name": "Bathukamma",
+        "desc": "The beautiful floral festival of Telangana, highly celebrated here."
+      }
+    ]
+  },
+  "Pondicherry": {
+    "January": [
+      {
+        "name": "Pongal",
+        "desc": "The traditional harvest festival celebrated with joy and feasting."
+      }
+    ],
+    "August": [
+      {
+        "name": "Fête de Pondichéry",
+        "desc": "A celebration of the region's liberation with cultural programs."
+      }
+    ],
+    "December": [
+      {
+        "name": "Christmas & New Year",
+        "desc": "French-style celebrations with illuminated streets and beach parties."
+      }
+    ]
+  },
+  "Agra": {
+    "February": [
+      {
+        "name": "Taj Mahotsav",
+        "desc": "A 10-day festival of art, craft, culture and cuisine."
+      }
+    ]
+  },
+  "Udaipur": {
+    "March": [
+      {
+        "name": "Mewar Festival",
+        "desc": "Welcoming the arrival of spring."
+      }
+    ]
+  },
+  "Varanasi": {
+    "November": [
+      {
+        "name": "Dev Deepawali",
+        "desc": "The festival of Kartik Poornima is celebrated with thousands of lamps on the ghats."
+      }
+    ]
+  },
+  "Munnar": {
+    "October": [
+      {
+        "name": "Neelakurinji Blooming",
+        "desc": "Flowers bloom once in 12 years (check current status)."
+      }
+    ]
+  },
+  "Rishikesh": {
+    "March": [
+      {
+        "name": "International Yoga Festival",
+        "desc": "Week-long yoga classes and spiritual talks."
+      }
+    ]
+  },
+  "Dubai": {
+    "January": [
+      {
+        "name": "Dubai Shopping Festival",
+        "desc": "Massive discounts and entertainment across the city."
+      }
+    ]
+  },
+  "Paris": {
+    "July": [
+      {
+        "name": "Bastille Day",
+        "desc": "Fireworks and parades to celebrate the French National Day."
+      }
+    ]
+  },
+  "Tokyo": {
+    "April": [
+      {
+        "name": "Cherry Blossom Festival",
+        "desc": "Hanami (flower viewing) in parks."
+      }
+    ]
+  }
+}

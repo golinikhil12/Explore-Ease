@@ -1,0 +1,161 @@
+{
+  "Warangal": {
+    "police": "100",
+    "ambulance": "108",
+    "hospitals": [
+      {
+        "name": "MGM Hospital",
+        "map": "https://maps.google.com/?q=MGM+Hospital+Warangal",
+        "phone": "+91 870 242 2222"
+      }
+    ]
+  },
+  "Goa": {
+    "police": "100",
+    "ambulance": "108",
+    "hospitals": [
+      {
+        "name": "Goa Medical College (GMC)",
+        "map": "https://maps.google.com/?q=Goa+Medical+College",
+        "phone": "+91 832 249 5000"
+      }
+    ]
+  },
+  "Mumbai": {
+    "police": "100",
+    "ambulance": "108",
+    "hospitals": [
+      {
+        "name": "Lilavati Hospital",
+        "map": "https://maps.google.com/?q=Lilavati+Hospital+Mumbai",
+        "phone": "+91 22 2675 1000"
+      },
+      {
+        "name": "Kokilaben Dhirubhai Ambani Hospital",
+        "map": "https://maps.google.com/?q=Kokilaben+Hospital+Mumbai",
+        "phone": "+91 22 3099 9999"
+      }
+    ]
+  },
+  "Delhi": {
+    "police": "100",
+    "ambulance": "102 / 1099",
+    "hospitals": [
+      {
+        "name": "AIIMS",
+        "map": "https://maps.google.com/?q=AIIMS+New+Delhi",
+        "phone": "+91 11 2658 8500"
+      },
+      {
+        "name": "Fortis Escorts",
+        "map": "https://maps.google.com/?q=Fortis+Escorts+Delhi",
+        "phone": "+91 11 4713 5000"
+      }
+    ]
+  },
+  "Pondicherry": {
+    "police": "100",
+    "ambulance": "108",
+    "hospitals": [
+      {
+        "name": "JIPMER",
+        "map": "https://maps.google.com/?q=JIPMER+Pondicherry",
+        "phone": "+91 413 229 6000"
+      }
+    ]
+  },
+  "Jaipur": {
+    "police": "100",
+    "ambulance": "108",
+    "hospitals": [
+      {
+        "name": "SMS Hospital",
+        "map": "https://maps.google.com/?q=SMS+Hospital+Jaipur",
+        "phone": "+91 141 251 8233"
+      }
+    ]
+  },
+  "Manali": {
+    "police": "100",
+    "ambulance": "108",
+    "hospitals": [
+      {
+        "name": "Lady Willingdon Hospital",
+        "map": "https://maps.google.com/?q=Lady+Willingdon+Hospital+Manali",
+        "phone": "+91 1902 252 379"
+      }
+    ]
+  },
+  "Bali": {
+    "police": "110",
+    "ambulance": "118",
+    "hospitals": [
+      {
+        "name": "BIMC Hospital Kuta",
+        "map": "https://maps.google.com/?q=BIMC+Hospital+Kuta+Bali",
+        "phone": "+62 361 761 263"
+      },
+      {
+        "name": "Siloam Hospitals Denpasar",
+        "map": "https://maps.google.com/?q=Siloam+Hospitals+Bali",
+        "phone": "+62 361 779 900"
+      }
+    ]
+  },
+  "Agra": {
+    "police": "112",
+    "ambulance": "108",
+    "hospitals": [
+      "S.N. Medical College"
+    ]
+  },
+  "Udaipur": {
+    "police": "112",
+    "ambulance": "108",
+    "hospitals": [
+      "Maharana Bhupal Government Hospital"
+    ]
+  },
+  "Varanasi": {
+    "police": "112",
+    "ambulance": "108",
+    "hospitals": [
+      "Sir Sunderlal Hospital (BHU)"
+    ]
+  },
+  "Munnar": {
+    "police": "112",
+    "ambulance": "108",
+    "hospitals": [
+      "Tata Global Beverages General Hospital"
+    ]
+  },
+  "Rishikesh": {
+    "police": "112",
+    "ambulance": "108",
+    "hospitals": [
+      "AIIMS Rishikesh"
+    ]
+  },
+  "Dubai": {
+    "police": "999",
+    "ambulance": "998",
+    "hospitals": [
+      "Rashid Hospital"
+    ]
+  },
+  "Paris": {
+    "police": "17",
+    "ambulance": "15",
+    "hospitals": [
+      "Hôpital Européen Georges-Pompidou"
+    ]
+  },
+  "Tokyo": {
+    "police": "110",
+    "ambulance": "119",
+    "hospitals": [
+      "St. Luke's International Hospital"
+    ]
+  }
+}
